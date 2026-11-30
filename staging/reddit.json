@@ -1,50 +1,50 @@
 [
   {
-    "id": "1y45knr",
+    "id": "1y6olbi",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Apartment complex trying to charge us $600 deposit when we signed a lease stating $0 plus our lease ends in two months",
-    "excerpt": "Tennessee tenants with a signed lease specifying $0 deposit and no pet fees face demands for a $600 deposit and monthly pet fee after a maintenance visit noted pet-related mess and carpet damage.",
+    "title": "Zero check out report",
+    "excerpt": "UK tenants who moved out in October still lack a proper checkout report or itemized bills after seven weeks of requests, facing vague and delayed inventory claims including gardening and cleaning fees with no contemporaneous evidence.",
     "author": "unknown",
-    "date": "2026-11-24",
-    "url": "https://www.reddit.com/r/legal/comments/1y45knr/apartment_complex_trying_to_charge_us_600_deposit/",
+    "date": "2026-11-27",
+    "url": "https://www.reddit.com/r/rentingUK/comments/1y6olbi/zero_check_out_report/",
     "engagement": 0,
-    "tags": ["deposit", "pet-damage", "dispute", "lease"]
+    "tags": ["deposit", "checkout", "inventory", "dispute", "evidence"]
   },
   {
-    "id": "1y5mcvz",
+    "id": "1y5vnyj",
     "source": "Reddit",
-    "category": "Complaint",
-    "title": "Landlord threatening collections over $400+ in damages without providing documentation before lease ends Nov 30",
-    "excerpt": "Canadian tenants who cleaned and repaired minor issues before moving out received a demand for over $400 in undocumented damages, with threats of collections and no itemized list or photos provided.",
+    "category": "Best Practice",
+    "title": "What's the most frustrating move-in or move-out inspection issue you've ever dealt with?",
+    "excerpt": "Discussion highlights that most deposit disputes stem from missing dated photos and unsigned condition reports at move-in; managers recommend joint walkthroughs with photos of every surface and signed sheets to eliminate arguments over wear versus damage.",
     "author": "unknown",
-    "date": "2026-11-25",
-    "url": "https://www.reddit.com/r/legaladvicecanada/comments/1y5mcvz/landlord_threatening_collections_over_400_in/",
+    "date": "2026-11-26",
+    "url": "https://www.reddit.com/r/renting/comments/1y5vnyj/whats_the_most_frustrating_movein_or_moveout/",
     "engagement": 0,
-    "tags": ["deposit", "damage", "move-out", "documentation", "dispute"]
+    "tags": ["inventory", "photos", "move-in", "move-out", "best-practice"]
   },
   {
-    "id": "1y4zmqy",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "People are showing up at my rental because someone is collecting deposits for it?",
-    "excerpt": "A landlord reports strangers arriving to view a property that is not actively listed, having paid holding deposits to a scammer who copied photos and details from a previous listing.",
-    "author": "unknown",
-    "date": "2026-11-25",
-    "url": "https://www.reddit.com/r/LeaseLords/comments/1y4zmqy/people_are_showing_up_at_my_rental_because/",
-    "engagement": 0,
-    "tags": ["deposit", "scam", "listing"]
-  },
-  {
-    "id": "1y4fga9",
+    "id": "1y5p8dc",
     "source": "Reddit",
     "category": "Insight",
-    "title": "How are you handling guest ID checks and deposits without killing conversion?",
-    "excerpt": "Short-term rental host seeks effective stacks for ID verification and automated damage deposit holds that maintain booking conversion across multiple properties, discussing tools like Autohost and newer options.",
+    "title": "Condition reports, bond lodgement and inspections: the NSW, VIC and QLD rules side by side",
+    "excerpt": "Side-by-side comparison of Australian state rules on condition report timelines, bond lodgement deadlines, and inspection notice periods as of late 2026, useful for self-managing landlords and tenants handling documentation.",
     "author": "unknown",
-    "date": "2026-11-24",
-    "url": "https://www.reddit.com/r/ShortTermRentals/comments/1y4fga9/how_are_you_handling_guest_id_checks_and_deposits/",
+    "date": "2026-11-26",
+    "url": "https://www.reddit.com/r/AusPropertyChat/comments/1y5p8dc/",
     "engagement": 0,
-    "tags": ["deposit", "id-verification", "short-term", "furnished", "evidence"]
+    "tags": ["condition-report", "bond", "documentation", "inspections", "australia"]
+  },
+  {
+    "id": "1y731gb",
+    "source": "Reddit",
+    "category": "Best Practice",
+    "title": "Quick question on checkout messages and surprise 4-star reviews",
+    "excerpt": "Airbnb host asks how to handle checkout messages to avoid surprise lower reviews from unmentioned issues, suggesting a short night-before message plus a post-checkout note inviting private feedback before the review is left.",
+    "author": "unknown",
+    "date": "2026-11-27",
+    "url": "https://www.reddit.com/r/AirBnBHosts/comments/1y731gb/quick_question_on_checkout_messages_and_surprise/",
+    "engagement": 0,
+    "tags": ["checkout", "reviews", "communication", "short-term"]
   }
 ]
