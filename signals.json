@@ -1,5 +1,100 @@
 [
   {
+    "id": "2127788190216122528",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Guest disputes a ~€994 Airbnb host damage claim over contradictory invoices",
+    "excerpt": "A guest publicly asks Airbnb support to escalate a roughly €994 damage claim from a host near Paris, saying the invoices submitted contain red flags and contradictions and need human review.",
+    "author": "@WN_journey",
+    "date": "2026-12-01",
+    "url": "https://x.com/WN_journey/status/2127788190216122528",
+    "engagement": 0,
+    "tags": [
+      "Airbnb",
+      "guest",
+      "damage claim",
+      "dispute",
+      "invoices",
+      "France"
+    ]
+  },
+  {
+    "id": "2127819297330499639",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "After a near-total UK deposit grab: document move-in and move-out in detail",
+    "excerpt": "A UK renter recounts a former landlord demanding almost the whole deposit from neighbours who had spent days cleaning an immaculate flat, and advises keeping detailed photos and notes at both move-in and move-out.",
+    "author": "@ogadiogenes",
+    "date": "2026-12-01",
+    "url": "https://x.com/ogadiogenes/status/2127819297330499639",
+    "engagement": 0,
+    "tags": [
+      "UK",
+      "deposit",
+      "move-in",
+      "move-out",
+      "photos",
+      "evidence",
+      "tenant"
+    ]
+  },
+  {
+    "id": "2127806236724752714",
+    "source": "X",
+    "category": "Insight",
+    "title": "UK deposit scheme adjudication leaves landlord with just £6",
+    "excerpt": "A UK tenant says a former landlord tried to make deductions, but after she contested it through the TDS deposit scheme the landlord was awarded only £6, taken from deposit interest.",
+    "author": "@maryam_harjokey",
+    "date": "2026-12-01",
+    "url": "https://x.com/maryam_harjokey/status/2127806236724752714",
+    "engagement": 11,
+    "tags": [
+      "UK",
+      "TDS",
+      "deposit",
+      "dispute",
+      "adjudication",
+      "tenant"
+    ]
+  },
+  {
+    "id": "2127795946977456471",
+    "source": "X",
+    "category": "Complaint",
+    "title": "\"Fully furnished\" flat missing items, deposit at risk over faint wall marks",
+    "excerpt": "A renter in an Indian metro city lists renting pains: a 'fully furnished' flat that was missing the TV remote, and a security deposit that is effectively lost if the landlord finds a faint mark on the wall.",
+    "author": "@Apoorva41515882",
+    "date": "2026-12-01",
+    "url": "https://x.com/Apoorva41515882/status/2127795946977456471",
+    "engagement": 0,
+    "tags": [
+      "India",
+      "furnished",
+      "missing items",
+      "deposit",
+      "wall marks",
+      "tenant"
+    ]
+  },
+  {
+    "id": "1y9pgjd",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "I gave notice just over 60 days ago. My lease is up in 2 weeks, I'm moving out,and the fun has begun..",
+    "excerpt": "Tenant offered to pay for door damage caused while moving furniture but later faced complaints about room condition during a showing, questions about missing furniture from an unfurnished rental, and discovered the landlord had already installed new furniture while the tenant was still paying rent; suspects the full deposit will be withheld.",
+    "author": "unknown",
+    "date": "2026-12-01",
+    "url": "https://www.reddit.com/r/rentingUK/comments/1y9pgjd/i_gave_notice_just_over_60_days_ago_my_lease_is/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "damage",
+      "move-out",
+      "furniture",
+      "dispute"
+    ]
+  },
+  {
     "id": "2127266086878072864",
     "source": "X",
     "category": "Complaint",
@@ -144,6 +239,82 @@
     ]
   },
   {
+    "id": "2127451904951415251",
+    "source": "X",
+    "category": "Insight",
+    "title": "Airbnb host weighs review risk against filing a damage claim",
+    "excerpt": "A large Airbnb operator says a Thanksgiving guest left damage without mentioning it, and hosts often have to pick their battles: the hassle of getting Airbnb to cover damage is weighed against the risk of a bad review hurting the business.",
+    "author": "@boringbillionz",
+    "date": "2026-11-30",
+    "url": "https://x.com/boringbillionz/status/2127451904951415251",
+    "engagement": 158,
+    "tags": [
+      "Airbnb",
+      "host",
+      "damage",
+      "claims",
+      "reviews",
+      "guest"
+    ]
+  },
+  {
+    "id": "2127482611224506499",
+    "source": "X",
+    "category": "Complaint",
+    "title": "AirCover paid for damaged items but not post-party cleanup",
+    "excerpt": "A host says AirCover reimbursed items a guest damaged during a party, but the cleanup was neither charged to the guest nor covered, and the guest then left a poor review that Airbnb refused to remove.",
+    "author": "@imjake",
+    "date": "2026-11-30",
+    "url": "https://x.com/imjake/status/2127482611224506499",
+    "engagement": 0,
+    "tags": [
+      "Airbnb",
+      "AirCover",
+      "host",
+      "party",
+      "damage",
+      "cleaning",
+      "reviews"
+    ]
+  },
+  {
+    "id": "2127502366207340588",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Landlord: run move-out as a calendar process, not from memory",
+    "excerpt": "A Pennsylvania landlord and broker says move-out should be a scheduled process: photos at move-in, photos at move-out, and the itemized deduction list sent within the state's 30-day deadline, since missing it can cost double.",
+    "author": "@IanSHoover",
+    "date": "2026-11-30",
+    "url": "https://x.com/IanSHoover/status/2127502366207340588",
+    "engagement": 0,
+    "tags": [
+      "landlord",
+      "move-out",
+      "deadline",
+      "itemized list",
+      "photos",
+      "Pennsylvania"
+    ]
+  },
+  {
+    "id": "1y8xvc9",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Question about apartment deposit",
+    "excerpt": "After weeks of cleaning, a tenant had the full deposit withheld for vague 'beyond wear and tear' fees including high light-bulb charges, then the landlord stopped responding to requests for invoices or evidence; the tenant had not taken their own photos of the unit condition.",
+    "author": "unknown",
+    "date": "2026-11-30",
+    "url": "https://www.reddit.com/r/Smallclaims/comments/1y8xvc9/question_about_apartment_deposit/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "deductions",
+      "evidence",
+      "dispute",
+      "cleaning"
+    ]
+  },
+  {
     "id": "2127060499304996967",
     "source": "X",
     "category": "Complaint",
@@ -198,6 +369,24 @@
     ]
   },
   {
+    "id": "1y8aliz",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Moved out 9/16, security deposit postmarked 11/20",
+    "excerpt": "Colorado tenant received only about 20% of the security deposit more than 60 days after move-out, with no itemized statement of deductions, and is seeking advice on whether exceeding the statutory return period requires a full refund.",
+    "author": "unknown",
+    "date": "2026-11-29",
+    "url": "https://www.reddit.com/r/legal/comments/1y8aliz/moved_out_916_security_deposit_postmarked_1120/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "deadline",
+      "itemization",
+      "dispute",
+      "colorado"
+    ]
+  },
+  {
     "id": "2126695577249583207",
     "source": "X",
     "category": "Complaint",
@@ -213,6 +402,24 @@
       "host",
       "evidence",
       "appeal"
+    ]
+  },
+  {
+    "id": "1y7eh92",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Move out cleaning fee?",
+    "excerpt": "Florida tenant is being charged a flat $250 move-out cleaning and carpet shampoo fee despite the apartment being in normal condition and the lease not mentioning it; management discouraged self-cleaning by saying they would always find something and fees would add up.",
+    "author": "unknown",
+    "date": "2026-11-28",
+    "url": "https://www.reddit.com/r/Apartmentliving/comments/1y7eh92/move_out_cleaning_fee/",
+    "engagement": 0,
+    "tags": [
+      "cleaning",
+      "deposit",
+      "move-out",
+      "fees",
+      "lease"
     ]
   },
   {
