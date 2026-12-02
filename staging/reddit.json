@@ -4,11 +4,71 @@
     "source": "Reddit",
     "category": "Complaint",
     "title": "£174 cleaning deduction from deposit – is this reasonable?",
-    "excerpt": "UK tenant challenges a £174 professional cleaning charge after move-out for minor issues like light dust and needing a wipe-down, noting no invoice breakdown and that the property was not properly clean at move-in despite inventory claims.",
+    "excerpt": "UK tenant disputes a £174 professional clean charge for minor dust, kitchen debris, and bathroom wipe-down noted on the checkout report, pointing out the lack of any itemized breakdown from the cleaner and emails showing the unit was not properly cleaned at move-in despite the inventory claiming otherwise; photos and videos submitted to DPS.",
     "author": "unknown",
     "date": "2026-11-30",
     "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1y99el7/174_cleaning_deduction_from_deposit_is_this/",
     "engagement": 0,
     "tags": ["deposit", "cleaning", "checkout", "dispute", "evidence"]
+  },
+  {
+    "id": "1y8xvc9",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Question about apartment deposit",
+    "excerpt": "After weeks of cleaning, a tenant had the full deposit withheld for vague 'beyond wear and tear' fees including high light-bulb charges, then the landlord stopped responding to requests for invoices or evidence; the tenant had not taken their own photos of the unit condition.",
+    "author": "unknown",
+    "date": "2026-11-30",
+    "url": "https://www.reddit.com/r/Smallclaims/comments/1y8xvc9/question_about_apartment_deposit/",
+    "engagement": 0,
+    "tags": ["deposit", "deductions", "evidence", "dispute", "cleaning"]
+  },
+  {
+    "id": "1y7eh92",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Move out cleaning fee?",
+    "excerpt": "Florida tenant is being charged a flat $250 move-out cleaning and carpet shampoo fee despite the apartment being in normal condition and the lease not mentioning it; management discouraged self-cleaning by saying they would always find something and fees would add up.",
+    "author": "unknown",
+    "date": "2026-11-28",
+    "url": "https://www.reddit.com/r/Apartmentliving/comments/1y7eh92/move_out_cleaning_fee/",
+    "engagement": 0,
+    "tags": ["cleaning", "deposit", "move-out", "fees", "lease"]
+  },
+  {
+    "id": "1y9pgjd",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "I gave notice just over 60 days ago. My lease is up in 2 weeks, I'm moving out,and the fun has begun..",
+    "excerpt": "Tenant offered to pay for door damage caused while moving furniture but later faced complaints about room condition during a showing, questions about missing furniture from an unfurnished rental, and discovered the landlord had already installed new furniture while the tenant was still paying rent; suspects the full deposit will be withheld.",
+    "author": "unknown",
+    "date": "2026-12-01",
+    "url": "https://www.reddit.com/r/rentingUK/comments/1y9pgjd/i_gave_notice_just_over_60_days_ago_my_lease_is/",
+    "engagement": 0,
+    "tags": ["deposit", "damage", "move-out", "furniture", "dispute"]
+  },
+  {
+    "id": "1y8aliz",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Moved out 9/16, security deposit postmarked 11/20",
+    "excerpt": "Colorado tenant received only about 20% of the security deposit more than 60 days after move-out, with no itemized statement of deductions, and is seeking advice on whether exceeding the statutory return period requires a full refund.",
+    "author": "unknown",
+    "date": "2026-11-29",
+    "url": "https://www.reddit.com/r/legal/comments/1y8aliz/moved_out_916_security_deposit_postmarked_1120/",
+    "engagement": 0,
+    "tags": ["deposit", "deadline", "itemization", "dispute", "colorado"]
+  },
+  {
+    "id": "1y4zmqy",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "People are showing up at my rental because someone is collecting deposits for it?",
+    "excerpt": "Landlord reports multiple people arriving at a vacant rental after scammers used copied listing photos and descriptions to collect deposits; the unauthorized listings continue to appear after reports.",
+    "author": "unknown",
+    "date": "2026-11-25",
+    "url": "https://www.reddit.com/r/LeaseLords/comments/1y4zmqy/people_are_showing_up_at_my_rental_because/",
+    "engagement": 0,
+    "tags": ["scam", "deposit", "listing", "fraud", "landlord"]
   }
 ]
