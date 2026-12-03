@@ -1,137 +1,97 @@
 [
   {
-    "id": "2127451904951415251",
+    "id": "2128343909499863252",
     "source": "X",
     "category": "Insight",
-    "title": "Airbnb host weighs review risk against filing a damage claim",
-    "excerpt": "A large Airbnb operator says a Thanksgiving guest left damage without mentioning it, and hosts often have to pick their battles: the hassle of getting Airbnb to cover damage is weighed against the risk of a bad review hurting the business.",
-    "author": "@boringbillionz",
-    "date": "2026-11-30",
-    "url": "https://x.com/boringbillionz/status/2127451904951415251",
-    "engagement": 158,
-    "tags": [
-      "Airbnb",
-      "host",
-      "damage",
-      "claims",
-      "reviews",
-      "guest"
-    ]
-  },
-  {
-    "id": "2127482611224506499",
-    "source": "X",
-    "category": "Complaint",
-    "title": "AirCover paid for damaged items but not post-party cleanup",
-    "excerpt": "A host says AirCover reimbursed items a guest damaged during a party, but the cleanup was neither charged to the guest nor covered, and the guest then left a poor review that Airbnb refused to remove.",
-    "author": "@imjake",
-    "date": "2026-11-30",
-    "url": "https://x.com/imjake/status/2127482611224506499",
-    "engagement": 0,
-    "tags": [
-      "Airbnb",
-      "AirCover",
-      "host",
-      "party",
-      "damage",
-      "cleaning",
-      "reviews"
-    ]
-  },
-  {
-    "id": "2127788190216122528",
-    "source": "X",
-    "category": "Complaint",
-    "title": "Guest disputes a ~€994 Airbnb host damage claim over contradictory invoices",
-    "excerpt": "A guest publicly asks Airbnb support to escalate a roughly €994 damage claim from a host near Paris, saying the invoices submitted contain red flags and contradictions and need human review.",
-    "author": "@WN_journey",
-    "date": "2026-12-01",
-    "url": "https://x.com/WN_journey/status/2127788190216122528",
-    "engagement": 0,
-    "tags": [
-      "Airbnb",
-      "guest",
-      "damage claim",
-      "dispute",
-      "invoices",
-      "France"
-    ]
-  },
-  {
-    "id": "2127819297330499639",
-    "source": "X",
-    "category": "Best Practice",
-    "title": "After a near-total UK deposit grab: document move-in and move-out in detail",
-    "excerpt": "A UK renter recounts a former landlord demanding almost the whole deposit from neighbours who had spent days cleaning an immaculate flat, and advises keeping detailed photos and notes at both move-in and move-out.",
-    "author": "@ogadiogenes",
-    "date": "2026-12-01",
-    "url": "https://x.com/ogadiogenes/status/2127819297330499639",
-    "engagement": 0,
-    "tags": [
-      "UK",
-      "deposit",
-      "move-in",
-      "move-out",
-      "photos",
-      "evidence",
-      "tenant"
-    ]
-  },
-  {
-    "id": "2127502366207340588",
-    "source": "X",
-    "category": "Best Practice",
-    "title": "Landlord: run move-out as a calendar process, not from memory",
-    "excerpt": "A Pennsylvania landlord and broker says move-out should be a scheduled process: photos at move-in, photos at move-out, and the itemized deduction list sent within the state's 30-day deadline, since missing it can cost double.",
-    "author": "@IanSHoover",
-    "date": "2026-11-30",
-    "url": "https://x.com/IanSHoover/status/2127502366207340588",
-    "engagement": 0,
+    "title": "Tenant skips last month's rent, leaves damage beyond the deposit",
+    "excerpt": "A property operator reports a tenant who moved out after telling the landlord to keep the security deposit in place of the final month's rent, leaving rotted cabinets, damaged flooring and pet and smoke odours that the deposit will not cover.",
+    "author": "@benkreit",
+    "date": "2026-12-03",
+    "url": "https://x.com/benkreit/status/2128343909499863252",
+    "engagement": 2,
     "tags": [
       "landlord",
       "move-out",
-      "deadline",
-      "itemized list",
-      "photos",
-      "Pennsylvania"
-    ]
-  },
-  {
-    "id": "2127806236724752714",
-    "source": "X",
-    "category": "Insight",
-    "title": "UK deposit scheme adjudication leaves landlord with just £6",
-    "excerpt": "A UK tenant says a former landlord tried to make deductions, but after she contested it through the TDS deposit scheme the landlord was awarded only £6, taken from deposit interest.",
-    "author": "@maryam_harjokey",
-    "date": "2026-12-01",
-    "url": "https://x.com/maryam_harjokey/status/2127806236724752714",
-    "engagement": 11,
-    "tags": [
-      "UK",
-      "TDS",
       "deposit",
-      "dispute",
-      "adjudication",
-      "tenant"
+      "damage",
+      "last month's rent",
+      "pets"
     ]
   },
   {
-    "id": "2127795946977456471",
+    "id": "2128212253912547672",
     "source": "X",
-    "category": "Complaint",
-    "title": "\"Fully furnished\" flat missing items, deposit at risk over faint wall marks",
-    "excerpt": "A renter in an Indian metro city lists renting pains: a 'fully furnished' flat that was missing the TV remote, and a security deposit that is effectively lost if the landlord finds a faint mark on the wall.",
-    "author": "@Apoorva41515882",
-    "date": "2026-12-01",
-    "url": "https://x.com/Apoorva41515882/status/2127795946977456471",
+    "category": "Best Practice",
+    "title": "Airbnb damage claim: file within 14 days and keep it all in the thread",
+    "excerpt": "A host managing many Airbnbs lays out the claim sequence: open a Resolution Center request within 14 days of checkout, give the guest 24 hours to respond, escalate to Host Damage Protection if refused or ignored, and keep all communication in the Airbnb message thread.",
+    "author": "@CalebWShore",
+    "date": "2026-12-02",
+    "url": "https://x.com/CalebWShore/status/2128212253912547672",
     "engagement": 0,
     "tags": [
-      "India",
-      "furnished",
-      "missing items",
+      "Airbnb",
+      "host",
+      "damage claim",
+      "Resolution Center",
+      "deadline",
+      "evidence"
+    ]
+  },
+  {
+    "id": "2127967984564273428",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Guest's account stays locked after a false host damage claim was overturned",
+    "excerpt": "A guest says a host removed a bedroom lock to enter and then filed a false damage claim; the claim was overturned and the host removed, but the guest's Airbnb account is still locked by an automated flag.",
+    "author": "@chaotickumi",
+    "date": "2026-12-02",
+    "url": "https://x.com/chaotickumi/status/2127967984564273428",
+    "engagement": 1,
+    "tags": [
+      "Airbnb",
+      "guest",
+      "false damage claim",
+      "dispute",
+      "account lock",
+      "support"
+    ]
+  },
+  {
+    "id": "2128394598993350919",
+    "source": "X",
+    "category": "Idea",
+    "title": "Deposit escrow tied to confirmed move-in and move-out reports",
+    "excerpt": "A tech poster sketches a deposit flow where the tenant's deposit sits in escrow alongside a move-in report the landlord confirms, and at move-out the landlord either releases it or claims damage with a move-out report that the tenant can accept or dispute.",
+    "author": "@Shankar13977790",
+    "date": "2026-12-03",
+    "url": "https://x.com/Shankar13977790/status/2128394598993350919",
+    "engagement": 0,
+    "tags": [
       "deposit",
-      "wall marks",
-      "tenant"
+      "escrow",
+      "move-in report",
+      "move-out report",
+      "dispute",
+      "idea"
+    ]
+  },
+  {
+    "id": "2128381041413120121",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Indian rentals stack painting and move-in fees on top of the deposit",
+    "excerpt": "A writer on Indian metro renting says tenants pay the deposit, brokerage and advance rent, then face painting charges, maintenance charges and a society move-in fee before they even unpack.",
+    "author": "@ItsAnupX",
+    "date": "2026-12-03",
+    "url": "https://x.com/ItsAnupX/status/2128381041413120121",
+    "engagement": 12,
+    "tags": [
+      "India",
+      "tenant",
+      "move-in",
+      "deposit",
+      "fees",
+      "painting charge"
     ]
   }
 ]
