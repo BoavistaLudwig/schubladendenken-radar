@@ -1,97 +1,104 @@
 [
   {
-    "id": "2128343909499863252",
+    "id": "2128729151003930697",
     "source": "X",
-    "category": "Insight",
-    "title": "Tenant skips last month's rent, leaves damage beyond the deposit",
-    "excerpt": "A property operator reports a tenant who moved out after telling the landlord to keep the security deposit in place of the final month's rent, leaving rotted cabinets, damaged flooring and pet and smoke odours that the deposit will not cover.",
-    "author": "@benkreit",
-    "date": "2026-12-03",
-    "url": "https://x.com/benkreit/status/2128343909499863252",
-    "engagement": 2,
+    "category": "Complaint",
+    "title": "Deposit still unresolved a month after move-out",
+    "excerpt": "A tenant says their deposit with a managed-rental company is still unpaid a month after move-out, while the settlement adds a lock-in penalty, extra rent and cleaning charges against it.",
+    "author": "@SpraygodLL",
+    "date": "2026-12-04",
+    "url": "https://x.com/SpraygodLL/status/2128729151003930697",
+    "engagement": 0,
     "tags": [
-      "landlord",
-      "move-out",
       "deposit",
-      "damage",
-      "last month's rent",
-      "pets"
+      "move-out",
+      "settlement",
+      "property manager"
     ]
   },
   {
-    "id": "2128212253912547672",
+    "id": "2128509486033965433",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Guest's belongings held over disputed cleaning fee",
+    "excerpt": "A guest says a platform case manager told them to pay a disputed cleaning fee for leftover takeout boxes before the host returns their forgotten belongings, even though the damage policy excludes it.",
+    "author": "@Brand0nrz01",
+    "date": "2026-12-03",
+    "url": "https://x.com/Brand0nrz01/status/2128509486033965433",
+    "engagement": 0,
+    "tags": [
+      "short-term rental",
+      "cleaning fee",
+      "dispute",
+      "left items"
+    ]
+  },
+  {
+    "id": "2128430092271661489",
     "source": "X",
     "category": "Best Practice",
-    "title": "Airbnb damage claim: file within 14 days and keep it all in the thread",
-    "excerpt": "A host managing many Airbnbs lays out the claim sequence: open a Resolution Center request within 14 days of checkout, give the guest 24 hours to respond, escalate to Host Damage Protection if refused or ignored, and keep all communication in the Airbnb message thread.",
-    "author": "@CalebWShore",
-    "date": "2026-12-02",
-    "url": "https://x.com/CalebWShore/status/2128212253912547672",
+    "title": "Photo checklist after every turnover",
+    "excerpt": "A host says that after every turnover they run a photo checklist so the unit matches the listing photos, noting that most 'not as described' disputes start with a small missing item like a kettle.",
+    "author": "@w_skelley_re",
+    "date": "2026-12-03",
+    "url": "https://x.com/w_skelley_re/status/2128430092271661489",
     "engagement": 0,
     "tags": [
-      "Airbnb",
-      "host",
-      "damage claim",
-      "Resolution Center",
-      "deadline",
-      "evidence"
+      "turnover",
+      "photos",
+      "checklist",
+      "missing items",
+      "host"
     ]
   },
   {
-    "id": "2127967984564273428",
+    "id": "2128680842859807141",
     "source": "X",
-    "category": "Complaint",
-    "title": "Guest's account stays locked after a false host damage claim was overturned",
-    "excerpt": "A guest says a host removed a bedroom lock to enter and then filed a false damage claim; the claim was overturned and the host removed, but the guest's Airbnb account is still locked by an automated flag.",
-    "author": "@chaotickumi",
-    "date": "2026-12-02",
-    "url": "https://x.com/chaotickumi/status/2127967984564273428",
-    "engagement": 1,
-    "tags": [
-      "Airbnb",
-      "guest",
-      "false damage claim",
-      "dispute",
-      "account lock",
-      "support"
-    ]
-  },
-  {
-    "id": "2128394598993350919",
-    "source": "X",
-    "category": "Idea",
-    "title": "Deposit escrow tied to confirmed move-in and move-out reports",
-    "excerpt": "A tech poster sketches a deposit flow where the tenant's deposit sits in escrow alongside a move-in report the landlord confirms, and at move-out the landlord either releases it or claims damage with a move-out report that the tenant can accept or dispute.",
-    "author": "@Shankar13977790",
-    "date": "2026-12-03",
-    "url": "https://x.com/Shankar13977790/status/2128394598993350919",
+    "category": "Best Practice",
+    "title": "Have paperwork ready before deducting",
+    "excerpt": "A landlord says lawsuit threats over deductions rarely go anywhere when move-in photos, repair quotes and an itemized list sent before the legal deadline are ready, and only the actual damage cost is kept.",
+    "author": "@gkfrancke",
+    "date": "2026-12-04",
+    "url": "https://x.com/gkfrancke/status/2128680842859807141",
     "engagement": 0,
     "tags": [
-      "deposit",
-      "escrow",
-      "move-in report",
-      "move-out report",
-      "dispute",
-      "idea"
+      "landlord",
+      "deductions",
+      "move-in photos",
+      "itemized list"
     ]
   },
   {
-    "id": "2128381041413120121",
+    "id": "2128356490990039173",
+    "source": "X",
+    "category": "Insight",
+    "title": "Compare check-in inventory with checkout report",
+    "excerpt": "A reply points out that a deduction should start from comparing the original inventory with the checkout report, which the landlord in the case discussed apparently skipped.",
+    "author": "@Auriel_zy",
+    "date": "2026-12-03",
+    "url": "https://x.com/Auriel_zy/status/2128356490990039173",
+    "engagement": 0,
+    "tags": [
+      "inventory",
+      "checkout report",
+      "deductions"
+    ]
+  },
+  {
+    "id": "2128410559523750142",
     "source": "X",
     "category": "Complaint",
-    "title": "Indian rentals stack painting and move-in fees on top of the deposit",
-    "excerpt": "A writer on Indian metro renting says tenants pay the deposit, brokerage and advance rent, then face painting charges, maintenance charges and a society move-in fee before they even unpack.",
-    "author": "@ItsAnupX",
+    "title": "Hidden 'key-damage' fee on move-in",
+    "excerpt": "A renter warns that first-time shared-housing tenants often face a 2-3 month deposit plus a separate key-damage fee that was not in the listing.",
+    "author": "@Apoorvakhush",
     "date": "2026-12-03",
-    "url": "https://x.com/ItsAnupX/status/2128381041413120121",
-    "engagement": 12,
+    "url": "https://x.com/Apoorvakhush/status/2128410559523750142",
+    "engagement": 0,
     "tags": [
-      "India",
-      "tenant",
       "move-in",
+      "hidden fees",
       "deposit",
-      "fees",
-      "painting charge"
+      "shared housing"
     ]
   }
 ]
