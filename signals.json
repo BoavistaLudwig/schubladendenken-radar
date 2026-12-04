@@ -1,5 +1,39 @@
 [
   {
+    "id": "2128729151003930697",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Deposit still unresolved a month after move-out",
+    "excerpt": "A tenant says their deposit with a managed-rental company is still unpaid a month after move-out, while the settlement adds a lock-in penalty, extra rent and cleaning charges against it.",
+    "author": "@SpraygodLL",
+    "date": "2026-12-04",
+    "url": "https://x.com/SpraygodLL/status/2128729151003930697",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "move-out",
+      "settlement",
+      "property manager"
+    ]
+  },
+  {
+    "id": "2128680842859807141",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Have paperwork ready before deducting",
+    "excerpt": "A landlord says lawsuit threats over deductions rarely go anywhere when move-in photos, repair quotes and an itemized list sent before the legal deadline are ready, and only the actual damage cost is kept.",
+    "author": "@gkfrancke",
+    "date": "2026-12-04",
+    "url": "https://x.com/gkfrancke/status/2128680842859807141",
+    "engagement": 0,
+    "tags": [
+      "landlord",
+      "deductions",
+      "move-in photos",
+      "itemized list"
+    ]
+  },
+  {
     "id": "2128343909499863252",
     "source": "X",
     "category": "Insight",
@@ -54,6 +88,74 @@
       "deposit",
       "fees",
       "painting charge"
+    ]
+  },
+  {
+    "id": "2128509486033965433",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Guest's belongings held over disputed cleaning fee",
+    "excerpt": "A guest says a platform case manager told them to pay a disputed cleaning fee for leftover takeout boxes before the host returns their forgotten belongings, even though the damage policy excludes it.",
+    "author": "@Brand0nrz01",
+    "date": "2026-12-03",
+    "url": "https://x.com/Brand0nrz01/status/2128509486033965433",
+    "engagement": 0,
+    "tags": [
+      "short-term rental",
+      "cleaning fee",
+      "dispute",
+      "left items"
+    ]
+  },
+  {
+    "id": "2128430092271661489",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Photo checklist after every turnover",
+    "excerpt": "A host says that after every turnover they run a photo checklist so the unit matches the listing photos, noting that most 'not as described' disputes start with a small missing item like a kettle.",
+    "author": "@w_skelley_re",
+    "date": "2026-12-03",
+    "url": "https://x.com/w_skelley_re/status/2128430092271661489",
+    "engagement": 0,
+    "tags": [
+      "turnover",
+      "photos",
+      "checklist",
+      "missing items",
+      "host"
+    ]
+  },
+  {
+    "id": "2128356490990039173",
+    "source": "X",
+    "category": "Insight",
+    "title": "Compare check-in inventory with checkout report",
+    "excerpt": "A reply points out that a deduction should start from comparing the original inventory with the checkout report, which the landlord in the case discussed apparently skipped.",
+    "author": "@Auriel_zy",
+    "date": "2026-12-03",
+    "url": "https://x.com/Auriel_zy/status/2128356490990039173",
+    "engagement": 0,
+    "tags": [
+      "inventory",
+      "checkout report",
+      "deductions"
+    ]
+  },
+  {
+    "id": "2128410559523750142",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Hidden 'key-damage' fee on move-in",
+    "excerpt": "A renter warns that first-time shared-housing tenants often face a 2-3 month deposit plus a separate key-damage fee that was not in the listing.",
+    "author": "@Apoorvakhush",
+    "date": "2026-12-03",
+    "url": "https://x.com/Apoorvakhush/status/2128410559523750142",
+    "engagement": 0,
+    "tags": [
+      "move-in",
+      "hidden fees",
+      "deposit",
+      "shared housing"
     ]
   },
   {
@@ -410,6 +512,24 @@
     ]
   },
   {
+    "id": "1y9e1g7",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "LF Advice returning deposit. Before and after having a lodger for 2 months",
+    "excerpt": "Landlord asks for advice on how much deposit to return after a two-month lodger stay that left permanent carpet stains, a ruined mattress, and a missing drawer from furniture, sharing photos of the condition after professional cleaning.",
+    "author": "unknown",
+    "date": "2026-11-30",
+    "url": "https://www.reddit.com/r/uklandlords/comments/1y9e1g7/lf_advice_returning_deposit_before_and_after/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "damage",
+      "lodger",
+      "carpet",
+      "UK"
+    ]
+  },
+  {
     "id": "2127060499304996967",
     "source": "X",
     "category": "Complaint",
@@ -515,6 +635,24 @@
       "move-out",
       "fees",
       "lease"
+    ]
+  },
+  {
+    "id": "1y7pb2d",
+    "source": "Reddit",
+    "category": "Idea",
+    "title": "I made a moving inventory app because the mover's carbon-copy sheet is useless on delivery day",
+    "excerpt": "Developer built a mobile app that lets users scan box sticker numbers, compare lists against mover paperwork, tick items off on delivery, and attach damage photos, producing a report useful for claims and handover documentation.",
+    "author": "unknown",
+    "date": "2026-11-28",
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1y7pb2d/i_made_a_moving_inventory_app_because_the_movers/",
+    "engagement": 0,
+    "tags": [
+      "inventory",
+      "tool",
+      "app",
+      "documentation",
+      "move-in"
     ]
   },
   {
@@ -874,6 +1012,24 @@
       "move-in",
       "urgent-repair",
       "australia"
+    ]
+  },
+  {
+    "id": "1y66xjr",
+    "source": "Reddit",
+    "category": "Best Practice",
+    "title": "Update: Security deposit situation with BGC (Forbes Town Road) landlord + strong warning for expats",
+    "excerpt": "Expat describes a broker retaining a large share of the security deposit and shares protective steps: insist on a joint inspection before handing over keys, verify the actual owner, request group communication including the owner, and document everything thoroughly.",
+    "author": "unknown",
+    "date": "2026-11-26",
+    "url": "https://www.reddit.com/r/RentPH/comments/1y66xjr/update_security_deposit_situation_with_bgc_forbes/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "inspection",
+      "documentation",
+      "handover",
+      "Philippines"
     ]
   },
   {
