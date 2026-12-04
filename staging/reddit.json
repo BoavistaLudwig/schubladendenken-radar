@@ -1,50 +1,86 @@
 [
   {
-    "id": "1y5vnyj",
-    "source": "Reddit",
-    "category": "Best Practice",
-    "title": "What's the most frustrating move-in or move-out inspection issue you've ever dealt with?",
-    "excerpt": "Discussion of common deposit disputes caused by missing dated photos and unsigned condition reports; experienced managers recommend joint walkthroughs with photos of every surface on day one, both parties signing the same sheet, and emailing the record promptly, while noting overlooked areas like oven interiors, under sinks, and doorway carpets.",
-    "author": "unknown",
-    "date": "2026-11-26",
-    "url": "https://www.reddit.com/r/renting/comments/1y5vnyj/whats_the_most_frustrating_movein_or_moveout/",
-    "engagement": 0,
-    "tags": ["inventory", "photos", "deposit", "move-in", "best-practice", "evidence"]
-  },
-  {
     "id": "1y6olbi",
     "source": "Reddit",
     "category": "Complaint",
     "title": "Zero check out report",
-    "excerpt": "UK tenant waited seven weeks after move-out for a check-out report and deposit return; landlord eventually supplied a late inventory created after repairs and deductions for gardening, light bulbs, and dog cleaning with no contemporaneous evidence, prompting a TDS dispute.",
+    "excerpt": "Tenant waited weeks for a proper check-out inventory and itemized deposit deductions after moving out. The landlord eventually provided a late inventory performed after repairs had already been done, leading to a TDS dispute over charges for gardening, dog cleaning, and other items with limited evidence.",
     "author": "unknown",
     "date": "2026-11-27",
     "url": "https://www.reddit.com/r/rentingUK/comments/1y6olbi/zero_check_out_report/",
     "engagement": 0,
-    "tags": ["checkout", "inventory", "deposit", "dispute", "uk", "evidence"]
+    "tags": ["deposit", "inventory", "dispute", "check-out", "UK"]
   },
   {
     "id": "1y5p8dc",
     "source": "Reddit",
     "category": "Insight",
     "title": "Condition reports, bond lodgement and inspections: the NSW, VIC and QLD rules side by side",
-    "excerpt": "Side-by-side summary of Australian state rules as of November 2026 for initial condition reports (return deadlines of 5–7 days), bond lodgement timelines and maximum amounts, routine inspection notice periods, and exit reporting requirements in Victoria.",
+    "excerpt": "Side-by-side comparison of Australian state rules for start and end condition reports, bond lodgement deadlines, and inspection requirements in NSW, Victoria, and Queensland. Highlights short timeframes that affect evidence collection and deposit claims.",
     "author": "unknown",
     "date": "2026-11-26",
     "url": "https://www.reddit.com/r/AusPropertyChat/comments/1y5p8dc/condition_reports_bond_lodgement_and_inspections/",
     "engagement": 0,
-    "tags": ["condition-report", "bond", "inspections", "australia", "rules", "handover"]
+    "tags": ["condition-report", "bond", "Australia", "inspection", "documentation"]
   },
   {
-    "id": "1y5p8ld",
+    "id": "1y9e1g7",
     "source": "Reddit",
-    "category": "Complaint",
-    "title": "Ceramic toilet cracks, agent says it’s fine and professionals have told them it’s fine",
-    "excerpt": "Newly moved-in NSW tenant discovers significant cracks in a ceramic toilet bowl; agent dismisses them as cosmetic and previously inspected, while the tenant documents them on the condition report and requests urgent repair evidence under residential tenancies law.",
+    "category": "Insight",
+    "title": "LF Advice returning deposit. Before and after having a lodger for 2 months",
+    "excerpt": "Landlord asks for advice on how much deposit to return after a two-month lodger stay that left permanent carpet stains, a ruined mattress, and a missing drawer from furniture, sharing photos of the condition after professional cleaning.",
+    "author": "unknown",
+    "date": "2026-11-30",
+    "url": "https://www.reddit.com/r/uklandlords/comments/1y9e1g7/lf_advice_returning_deposit_before_and_after/",
+    "engagement": 0,
+    "tags": ["deposit", "damage", "lodger", "carpet", "UK"]
+  },
+  {
+    "id": "1y7pb2d",
+    "source": "Reddit",
+    "category": "Idea",
+    "title": "I made a moving inventory app because the mover's carbon-copy sheet is useless on delivery day",
+    "excerpt": "Developer built a mobile app that lets users scan box sticker numbers, compare lists against mover paperwork, tick items off on delivery, and attach damage photos, producing a report useful for claims and handover documentation.",
+    "author": "unknown",
+    "date": "2026-11-28",
+    "url": "https://www.reddit.com/r/IMadeThis/comments/1y7pb2d/i_made_a_moving_inventory_app_because_the_movers/",
+    "engagement": 0,
+    "tags": ["inventory", "tool", "app", "documentation", "move-in"]
+  },
+  {
+    "id": "1y5vnyj",
+    "source": "Reddit",
+    "category": "Best Practice",
+    "title": "What's the most frustrating move-in or move-out inspection issue you've ever dealt with?",
+    "excerpt": "Discussion of common inspection frustrations with practical advice: take dated photos of often-missed areas such as inside ovens, under sinks, and carpet near doorways; use detailed condition reports with written notes; get signatures or email evidence promptly to protect against deposit disputes.",
     "author": "unknown",
     "date": "2026-11-26",
-    "url": "https://www.reddit.com/r/shitrentals/comments/1y5p8ld/ceramic_toilet_cracks_agent_says_its_fine_and/",
+    "url": "https://www.reddit.com/r/renting/comments/1y5vnyj/whats_the_most_frustrating_movein_or_moveout/",
     "engagement": 0,
-    "tags": ["condition-report", "damage", "move-in", "urgent-repair", "australia"]
+    "tags": ["inspection", "checklist", "photos", "best-practice", "deposit"]
+  },
+  {
+    "id": "1y8aliz",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Moved out 9/16, security deposit postmarked 11/20",
+    "excerpt": "Colorado tenant received a partial security deposit check postmarked more than two months after move-out, with no itemized list of deductions, and is seeking clarification on whether the delay requires a full refund under state rules.",
+    "author": "unknown",
+    "date": "2026-11-29",
+    "url": "https://www.reddit.com/r/legal/comments/1y8aliz/moved_out_916_security_deposit_postmarked_1120/",
+    "engagement": 0,
+    "tags": ["deposit", "late-return", "itemized", "Colorado", "dispute"]
+  },
+  {
+    "id": "1y66xjr",
+    "source": "Reddit",
+    "category": "Best Practice",
+    "title": "Update: Security deposit situation with BGC (Forbes Town Road) landlord + strong warning for expats",
+    "excerpt": "Expat describes a broker retaining a large share of the security deposit and shares protective steps: insist on a joint inspection before handing over keys, verify the actual owner, request group communication including the owner, and document everything thoroughly.",
+    "author": "unknown",
+    "date": "2026-11-26",
+    "url": "https://www.reddit.com/r/RentPH/comments/1y66xjr/update_security_deposit_situation_with_bgc_forbes/",
+    "engagement": 0,
+    "tags": ["deposit", "inspection", "documentation", "handover", "Philippines"]
   }
 ]
