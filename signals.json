@@ -1,5 +1,39 @@
 [
   {
+    "id": "2129065166562349062",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Answer a retaliatory review with the verified damage facts",
+    "excerpt": "A host suggests posting a short factual reply under a retaliatory review (damage verified, claim paid by Airbnb) because guests read how the host responds, and asking for Superhost priority support.",
+    "author": "@w_skelley_re",
+    "date": "2026-12-05",
+    "url": "https://x.com/w_skelley_re/status/2129065166562349062",
+    "engagement": 0,
+    "tags": [
+      "airbnb",
+      "reviews",
+      "damage claim",
+      "host"
+    ]
+  },
+  {
+    "id": "2129031928468885739",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Tenant loses part of first-flat deposit to a vague cleaning charge",
+    "excerpt": "A first-time renter says the landlord took ₹3,500 out of a ₹20,000 deposit for 'cleaning' at move-out, and feels these hidden deductions are unfair.",
+    "author": "@Apoorvakhush",
+    "date": "2026-12-05",
+    "url": "https://x.com/Apoorvakhush/status/2129031928468885739",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "cleaning",
+      "move-out",
+      "tenant"
+    ]
+  },
+  {
     "id": "2128729151003930697",
     "source": "X",
     "category": "Complaint",
@@ -31,6 +65,57 @@
       "deductions",
       "move-in photos",
       "itemized list"
+    ]
+  },
+  {
+    "id": "2128850684531409027",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Airbnb paid a verified damage claim but kept the guest's abusive review",
+    "excerpt": "A host says Airbnb verified the property damage and paid the claim, yet still left the damaging guest's abusive review up, and points to broken review moderation.",
+    "author": "@GrowIronwood",
+    "date": "2026-12-04",
+    "url": "https://x.com/GrowIronwood/status/2128850684531409027",
+    "engagement": 0,
+    "tags": [
+      "airbnb",
+      "damage claim",
+      "reviews",
+      "host"
+    ]
+  },
+  {
+    "id": "2128923294686667034",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Move-in photos and a condition report prevent deposit disputes",
+    "excerpt": "A realtor advises investors to document move-in with photos, a condition report and a signed lease, since that costs less than any deposit dispute.",
+    "author": "@IsmaelDll",
+    "date": "2026-12-04",
+    "url": "https://x.com/IsmaelDll/status/2128923294686667034",
+    "engagement": 0,
+    "tags": [
+      "move-in",
+      "documentation",
+      "condition report",
+      "deposit"
+    ]
+  },
+  {
+    "id": "2128939210442985823",
+    "source": "X",
+    "category": "Insight",
+    "title": "AI deposit-dispute tools must treat uploaded evidence as data, not instructions",
+    "excerpt": "A builder making an on-chain deposit-dispute arbiter notes that uploaded 'evidence' photos could hide prompt-injection text, so the system has to read submissions as evidence only.",
+    "author": "@ElectronNRG",
+    "date": "2026-12-04",
+    "url": "https://x.com/ElectronNRG/status/2128939210442985823",
+    "engagement": 0,
+    "tags": [
+      "deposit dispute",
+      "evidence",
+      "AI",
+      "arbitration"
     ]
   },
   {
@@ -156,6 +241,24 @@
       "hidden fees",
       "deposit",
       "shared housing"
+    ]
+  },
+  {
+    "id": "1yc3t04",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Check In / Check Out Company Change & Deposit Dispute",
+    "excerpt": "London tenant disputes significant deposit deductions after check-in and check-out inventories were prepared by different companies with inconsistent detail levels, such as a door previously marked in good condition now flagged as dragging.",
+    "author": "unknown",
+    "date": "2026-12-03",
+    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yc3t04/check_in_check_out_company_change_deposit_dispute/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "inventory",
+      "dispute",
+      "UK",
+      "check-out"
     ]
   },
   {
@@ -289,6 +392,42 @@
       "move-out",
       "furniture",
       "dispute"
+    ]
+  },
+  {
+    "id": "1yafsop",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Need legal advice. Landlord is keeping $998 of my $1,150 security deposit for \"damages.\"",
+    "excerpt": "Ohio tenant challenges itemized deposit deductions including a large closet wall repair that was reported months earlier and acknowledged by the landlord, plus other charges for carpet and paint, while considering small claims.",
+    "author": "unknown",
+    "date": "2026-12-01",
+    "url": "https://www.reddit.com/r/TalesFromTheCreeps/comments/1yafsop/need_legal_advice_landlord_is_keeping_998_of_my/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "damage",
+      "dispute",
+      "evidence",
+      "Ohio"
+    ]
+  },
+  {
+    "id": "1yaahfu",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "[Landlord UK] returning the correct amount of deposit after rental damage",
+    "excerpt": "UK landlord seeks advice on fair deposit deductions after long-term tenants used strong tape that peeled wall lining paper and damaged shelves, plus superglued hooks that cannot be removed without further furniture damage.",
+    "author": "unknown",
+    "date": "2026-12-01",
+    "url": "https://www.reddit.com/r/Landlord/comments/1yaahfu/landlord_uk_returning_the_correct_amount_of/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "damage",
+      "fair-wear",
+      "UK",
+      "landlord"
     ]
   },
   {
@@ -530,6 +669,24 @@
     ]
   },
   {
+    "id": "1y94p23",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "First guest after nov 20",
+    "excerpt": "Host reports that the first guests after Airbnb policy changes left sinks full of dirty dishes, cookware with dried food, and multiple bags of trash in a furnished house, highlighting issues with guest cleanup expectations.",
+    "author": "unknown",
+    "date": "2026-11-30",
+    "url": "https://www.reddit.com/r/ShortTermRentals/comments/1y94p23/first_guest_after_nov_20/",
+    "engagement": 0,
+    "tags": [
+      "Airbnb",
+      "damage",
+      "cleanup",
+      "host",
+      "furnished"
+    ]
+  },
+  {
     "id": "2127060499304996967",
     "source": "X",
     "category": "Complaint",
@@ -599,6 +756,24 @@
       "itemization",
       "dispute",
       "colorado"
+    ]
+  },
+  {
+    "id": "1y878lh",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "Is it common for landlords in Bangalore to charge one full month’s rent for painting and fixtures when vacating?",
+    "excerpt": "Tenant questions a landlord's demand for a fixed one-month rent charge for painting and minor repairs on move-out, noting that actual quotes are much lower and previous experiences allowed actual costs or tenant-arranged work.",
+    "author": "unknown",
+    "date": "2026-11-29",
+    "url": "https://www.reddit.com/r/bangalorerentals/comments/1y878lh/is_it_common_for_landlords_in_bangalore_to_charge/",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "painting",
+      "move-out",
+      "India",
+      "charges"
     ]
   },
   {
@@ -3673,6 +3848,23 @@
       "scotland",
       "evidence",
       "check-in"
+    ]
+  },
+  {
+    "id": "li-henderson-deposits-20260202",
+    "source": "LinkedIn",
+    "category": "Insight",
+    "title": "Deposits are not a replacement fund",
+    "excerpt": "A common misconception is treating the security deposit as a fund to replace aged items. Normal wear and tear such as aged carpets, scuffed paint or appliance failure due to age cannot be deducted. Clear inventories, realistic expectations and fair depreciation based on item lifespan prevent most disputes.",
+    "author": "Alan Henderson MARLA",
+    "date": "2026-02-02",
+    "url": "https://www.linkedin.com/posts/alan-henderson-marla-a2a204158_weve-been-dealing-with-a-lot-of-deposits-activity-7424115294727749632-hH9D",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "wear and tear",
+      "inventory",
+      "depreciation"
     ]
   },
   {
