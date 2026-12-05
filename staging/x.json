@@ -1,104 +1,87 @@
 [
   {
-    "id": "2128729151003930697",
+    "id": "2128850684531409027",
     "source": "X",
     "category": "Complaint",
-    "title": "Deposit still unresolved a month after move-out",
-    "excerpt": "A tenant says their deposit with a managed-rental company is still unpaid a month after move-out, while the settlement adds a lock-in penalty, extra rent and cleaning charges against it.",
-    "author": "@SpraygodLL",
+    "title": "Airbnb paid a verified damage claim but kept the guest's abusive review",
+    "excerpt": "A host says Airbnb verified the property damage and paid the claim, yet still left the damaging guest's abusive review up, and points to broken review moderation.",
+    "author": "@GrowIronwood",
     "date": "2026-12-04",
-    "url": "https://x.com/SpraygodLL/status/2128729151003930697",
+    "url": "https://x.com/GrowIronwood/status/2128850684531409027",
     "engagement": 0,
     "tags": [
-      "deposit",
-      "move-out",
-      "settlement",
-      "property manager"
-    ]
-  },
-  {
-    "id": "2128509486033965433",
-    "source": "X",
-    "category": "Complaint",
-    "title": "Guest's belongings held over disputed cleaning fee",
-    "excerpt": "A guest says a platform case manager told them to pay a disputed cleaning fee for leftover takeout boxes before the host returns their forgotten belongings, even though the damage policy excludes it.",
-    "author": "@Brand0nrz01",
-    "date": "2026-12-03",
-    "url": "https://x.com/Brand0nrz01/status/2128509486033965433",
-    "engagement": 0,
-    "tags": [
-      "short-term rental",
-      "cleaning fee",
-      "dispute",
-      "left items"
-    ]
-  },
-  {
-    "id": "2128430092271661489",
-    "source": "X",
-    "category": "Best Practice",
-    "title": "Photo checklist after every turnover",
-    "excerpt": "A host says that after every turnover they run a photo checklist so the unit matches the listing photos, noting that most 'not as described' disputes start with a small missing item like a kettle.",
-    "author": "@w_skelley_re",
-    "date": "2026-12-03",
-    "url": "https://x.com/w_skelley_re/status/2128430092271661489",
-    "engagement": 0,
-    "tags": [
-      "turnover",
-      "photos",
-      "checklist",
-      "missing items",
+      "airbnb",
+      "damage claim",
+      "reviews",
       "host"
     ]
   },
   {
-    "id": "2128680842859807141",
+    "id": "2129065166562349062",
     "source": "X",
     "category": "Best Practice",
-    "title": "Have paperwork ready before deducting",
-    "excerpt": "A landlord says lawsuit threats over deductions rarely go anywhere when move-in photos, repair quotes and an itemized list sent before the legal deadline are ready, and only the actual damage cost is kept.",
-    "author": "@gkfrancke",
-    "date": "2026-12-04",
-    "url": "https://x.com/gkfrancke/status/2128680842859807141",
+    "title": "Answer a retaliatory review with the verified damage facts",
+    "excerpt": "A host suggests posting a short factual reply under a retaliatory review (damage verified, claim paid by Airbnb) because guests read how the host responds, and asking for Superhost priority support.",
+    "author": "@w_skelley_re",
+    "date": "2026-12-05",
+    "url": "https://x.com/w_skelley_re/status/2129065166562349062",
     "engagement": 0,
     "tags": [
-      "landlord",
-      "deductions",
-      "move-in photos",
-      "itemized list"
+      "airbnb",
+      "reviews",
+      "damage claim",
+      "host"
     ]
   },
   {
-    "id": "2128356490990039173",
-    "source": "X",
-    "category": "Insight",
-    "title": "Compare check-in inventory with checkout report",
-    "excerpt": "A reply points out that a deduction should start from comparing the original inventory with the checkout report, which the landlord in the case discussed apparently skipped.",
-    "author": "@Auriel_zy",
-    "date": "2026-12-03",
-    "url": "https://x.com/Auriel_zy/status/2128356490990039173",
-    "engagement": 0,
-    "tags": [
-      "inventory",
-      "checkout report",
-      "deductions"
-    ]
-  },
-  {
-    "id": "2128410559523750142",
+    "id": "2129031928468885739",
     "source": "X",
     "category": "Complaint",
-    "title": "Hidden 'key-damage' fee on move-in",
-    "excerpt": "A renter warns that first-time shared-housing tenants often face a 2-3 month deposit plus a separate key-damage fee that was not in the listing.",
+    "title": "Tenant loses part of first-flat deposit to a vague cleaning charge",
+    "excerpt": "A first-time renter says the landlord took ₹3,500 out of a ₹20,000 deposit for 'cleaning' at move-out, and feels these hidden deductions are unfair.",
     "author": "@Apoorvakhush",
-    "date": "2026-12-03",
-    "url": "https://x.com/Apoorvakhush/status/2128410559523750142",
+    "date": "2026-12-05",
+    "url": "https://x.com/Apoorvakhush/status/2129031928468885739",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "cleaning",
+      "move-out",
+      "tenant"
+    ]
+  },
+  {
+    "id": "2128923294686667034",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Move-in photos and a condition report prevent deposit disputes",
+    "excerpt": "A realtor advises investors to document move-in with photos, a condition report and a signed lease, since that costs less than any deposit dispute.",
+    "author": "@IsmaelDll",
+    "date": "2026-12-04",
+    "url": "https://x.com/IsmaelDll/status/2128923294686667034",
     "engagement": 0,
     "tags": [
       "move-in",
-      "hidden fees",
-      "deposit",
-      "shared housing"
+      "documentation",
+      "condition report",
+      "deposit"
+    ]
+  },
+  {
+    "id": "2128939210442985823",
+    "source": "X",
+    "category": "Insight",
+    "title": "AI deposit-dispute tools must treat uploaded evidence as data, not instructions",
+    "excerpt": "A builder making an on-chain deposit-dispute arbiter notes that uploaded 'evidence' photos could hide prompt-injection text, so the system has to read submissions as evidence only.",
+    "author": "@ElectronNRG",
+    "date": "2026-12-04",
+    "url": "https://x.com/ElectronNRG/status/2128939210442985823",
+    "engagement": 0,
+    "tags": [
+      "deposit dispute",
+      "evidence",
+      "AI",
+      "arbitration"
     ]
   }
 ]
