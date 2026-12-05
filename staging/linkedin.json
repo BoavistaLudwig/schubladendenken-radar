@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "li-albany-inventory-20260217",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Check-in inventory quality decides most deposit disputes",
+    "excerpt": "Most Scottish deposit disputes are won or lost by the quality of the check-in inventory rather than the check-out. A strong inventory needs clear condition descriptions, detailed dated photographs, and the same standard applied at check-out; without these, cleaning, wear and tear and missing items become matters of opinion.",
+    "author": "Albany Lettings",
+    "date": "2026-02-17",
+    "url": "https://www.linkedin.com/posts/albany-lettings-edinburgh_edinburghlandlords-propertymanagementscotland-activity-7429571693494349825-9Qvl",
+    "engagement": 0,
+    "tags": ["inventory", "deposit", "check-in", "Scotland", "evidence"]
+  },
+  {
+    "id": "li-quicklet-inventory-20260217",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Documented check-in inventory protects deposit decisions",
+    "excerpt": "Every tenancy should start with a clear detailed inventory of property condition supported by dated photographs. This creates an agreed benchmark so that later deductions for cleaning, damage or missing items are based on documented evidence rather than memory or subjective opinion.",
+    "author": "Quicklet Property Management",
+    "date": "2026-02-17",
+    "url": "https://www.linkedin.com/posts/quickletni_nilandlords-propertymanagementni-lettingsni-activity-7429571525596532736-iRhg",
+    "engagement": 0,
+    "tags": ["inventory", "check-in", "deposit", "evidence", "Northern Ireland"]
+  },
+  {
+    "id": "li-henderson-deposits-20260202",
+    "source": "LinkedIn",
+    "category": "Insight",
+    "title": "Deposits are not a replacement fund",
+    "excerpt": "A common misconception is treating the security deposit as a fund to replace aged items. Normal wear and tear such as aged carpets, scuffed paint or appliance failure due to age cannot be deducted. Clear inventories, realistic expectations and fair depreciation based on item lifespan prevent most disputes.",
+    "author": "Alan Henderson MARLA",
+    "date": "2026-02-02",
+    "url": "https://www.linkedin.com/posts/alan-henderson-marla-a2a204158_weve-been-dealing-with-a-lot-of-deposits-activity-7424115294727749632-hH9D",
+    "engagement": 0,
+    "tags": ["deposit", "wear and tear", "inventory", "depreciation"]
+  }
+]
