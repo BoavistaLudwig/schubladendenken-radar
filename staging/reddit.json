@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "id": "1yc3t04",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Check In / Check Out Company Change & Deposit Dispute",
+    "excerpt": "London tenant facing deposit deductions after move-out reports inconsistent inventories from different check-in and check-out companies. Vague 'good condition' notes on check-in contrast with detailed damage claims later, and the agency is pressuring them while being difficult after notice was given.",
+    "author": "unknown",
+    "date": "2026-12-03",
+    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yc3t04/check_in_check_out_company_change_deposit_dispute/",
+    "engagement": 0,
+    "tags": ["deposit", "inventory", "dispute", "check-in", "check-out", "UK"]
+  },
+  {
+    "id": "1ydg2l0",
+    "source": "Reddit",
+    "category": "Best Practice",
+    "title": "How do you guys make sure your cleaners actually got everything done?",
+    "excerpt": "Remote short-term rental hosts discuss methods to verify that cleaners completed turnovers fully, including structured photo shot lists, timing via smart locks, par sheets for consumables, and physical inspections to catch missing towels or unfinished tasks before guests arrive.",
+    "author": "unknown",
+    "date": "2026-12-05",
+    "url": "https://www.reddit.com/r/ShortTermRentals/comments/1ydg2l0/how_do_you_guys_make_sure_your_cleaners_actually/",
+    "engagement": 0,
+    "tags": ["turnover", "cleaner", "photos", "checklist", "STR", "missing-items"]
+  }
+]
