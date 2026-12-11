@@ -1,14 +1,38 @@
 [
   {
-    "id": "li-rpmgold-deposits-20261201",
+    "id": "li-kent-setup-window-20261204",
     "source": "LinkedIn",
-    "category": "Insight",
-    "title": "Independent landlords treat security deposits as essential protection",
-    "excerpt": "Survey data shows most independent landlords refuse to waive security deposits even to fill vacancies, viewing them as critical insurance against bad turnovers and damage that can erase a year's income for small operators.",
-    "author": "Real Property Management Gold",
-    "date": "2026-12-01",
-    "url": "https://www.linkedin.com/posts/real-property-management-gold_the-unmoving-barrier-why-renters-must-treat-activity-7533557624462647297-kObv",
+    "category": "Best Practice",
+    "title": "Delay rent start for short-let setup including inventory",
+    "excerpt": "A property operator needed time after move-in to furnish, complete an inventory, take photos and list before earning. The landlord agreed to a two-week rent-free setup window, avoiding pressure and leading to a stronger start for both sides. Timing concessions can matter more than price.",
+    "author": "Kent Housing UK",
+    "date": "2026-12-04",
+    "url": "https://www.linkedin.com/posts/kent-housing-uk_shortlet-servicedaccommodation-propertymanagement-activity-7534532368599027713-xRqA",
     "engagement": 0,
-    "tags": ["deposits", "turnover", "damage", "protection", "insight"]
+    "tags": ["short-let", "furnished", "inventory", "setup", "timing", "best-practice"]
+  },
+  {
+    "id": "li-crestcore-key-control-20261203",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Rekeying and key control when tenants move out",
+    "excerpt": "Property managers should address who else holds keys after a tenant leaves. The post points to six practical steps for rekeying and maintaining tight key control between tenancies to reduce security risks and disputes.",
+    "author": "CrestCore Realty LLC",
+    "date": "2026-12-03",
+    "url": "https://www.linkedin.com/posts/crestcore-realty-llc_who-else-has-a-key-rekeying-and-key-control-activity-7534403402735337473-IH7o",
+    "engagement": 0,
+    "tags": ["move-out", "keys", "rekeying", "security", "handover", "best-practice"]
+  },
+  {
+    "id": "li-fox-tech-checkin-20261203",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Tech upgrades for seamless rental check-ins",
+    "excerpt": "For short-term and vacation rentals, installing keyless entry, leak sensors, smart thermostats and reliable Wi-Fi ahead of peak periods reduces coordination hassle and protects against issues during guest arrivals and turnovers.",
+    "author": "Fox Property Management",
+    "date": "2026-12-03",
+    "url": "https://www.linkedin.com/posts/fox-property-management_foxpropertymanagement-sundanceboulder-activity-7534375940173250560-v0nN",
+    "engagement": 0,
+    "tags": ["check-in", "short-term", "tech", "keys", "sensors", "best-practice"]
   }
 ]
