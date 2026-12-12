@@ -1,26 +1,86 @@
 [
   {
-    "id": "1yc3t04",
+    "id": "1yhxfa5",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Check In / Check Out Company Change & Deposit Dispute",
-    "excerpt": "London tenant facing deposit deductions after move-out reports inconsistent inventories from different check-in and check-out companies. Vague 'good condition' notes on check-in contrast with detailed damage claims later, and the agency is pressuring them while being difficult after notice was given.",
+    "title": "[California] It’s been 24 days and landlord now says she needs more time to return deposit",
+    "excerpt": "Tenant reports no deposit return or itemized statement 24 days after move-out in California. Landlord now wants more time to assess scratches on a 10-year-old fridge and a garage door issue, despite the 21-day deadline having passed.",
     "author": "unknown",
-    "date": "2026-12-03",
-    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yc3t04/check_in_check_out_company_change_deposit_dispute/",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/Tenant/comments/1yhxfa5/california_its_been_24_days_and_landlord_now_says/",
     "engagement": 0,
-    "tags": ["deposit", "inventory", "dispute", "check-in", "check-out", "UK"]
+    "tags": ["deposit", "deadline", "damage", "dispute", "California"]
   },
   {
-    "id": "1ydg2l0",
+    "id": "1yg3lxn",
     "source": "Reddit",
-    "category": "Best Practice",
-    "title": "How do you guys make sure your cleaners actually got everything done?",
-    "excerpt": "Remote short-term rental hosts discuss methods to verify that cleaners completed turnovers fully, including structured photo shot lists, timing via smart locks, par sheets for consumables, and physical inspections to catch missing towels or unfinished tasks before guests arrive.",
+    "category": "Complaint",
+    "title": "what do I do about getting my deposit back when property management track record is for the housemates to pass it along?",
+    "excerpt": "California housemate worries about recovering deposit after giving notice due to conflict; property management leaves deposit transfer to remaining housemates rather than handling it directly, raising risk of disputes or withholding.",
     "author": "unknown",
-    "date": "2026-12-05",
-    "url": "https://www.reddit.com/r/ShortTermRentals/comments/1ydg2l0/how_do_you_guys_make_sure_your_cleaners_actually/",
+    "date": "2026-12-08",
+    "url": "https://www.reddit.com/r/PropertyManagement/comments/1yg3lxn/what_do_i_do_about_getting_my_deposit_back_when/",
     "engagement": 0,
-    "tags": ["turnover", "cleaner", "photos", "checklist", "STR", "missing-items"]
+    "tags": ["deposit", "housemates", "property-management", "dispute", "California"]
+  },
+  {
+    "id": "1yhfglo",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Landlord says she’ll only return my €600 deposit once she finds a new tenant – is this normal?",
+    "excerpt": "Dublin room renter moved out after notice but landlord refuses to return cash deposit until a new tenant is found, citing lack of funds for Christmas and low interest in the listing.",
+    "author": "unknown",
+    "date": "2026-12-10",
+    "url": "https://www.reddit.com/r/RentingInDublin/comments/1yhfglo/landlord_says_shell_only_return_my_600_deposit/",
+    "engagement": 0,
+    "tags": ["deposit", "withholding", "room-rental", "dispute", "Dublin"]
+  },
+  {
+    "id": "1ye5ab8",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "Questions about my liability for this dump",
+    "excerpt": "Long-term tenant in an unupdated Boise townhome asks whether the landlord can charge for aging flooring and carpet at move-out when the unit will be renovated anyway to match other properties in the complex.",
+    "author": "unknown",
+    "date": "2026-12-06",
+    "url": "https://www.reddit.com/r/Tenant/comments/1ye5ab8/questions_about_my_liability_for_this_dump/",
+    "engagement": 0,
+    "tags": ["deposit", "wear-and-tear", "renovation", "liability", "Idaho"]
+  },
+  {
+    "id": "1yg7fz5",
+    "source": "Reddit",
+    "category": "Idea",
+    "title": "PMS for corporate housing (2 weeks to 12 months, B2B, mix of owned + sublet units)? What do you use?",
+    "excerpt": "Operator of mid-term corporate housing seeks property management software that handles rolling monthly company invoices, deposits, sublet margins, and external partner inspections with photos, beyond standard short-term tools.",
+    "author": "unknown",
+    "date": "2026-12-08",
+    "url": "https://www.reddit.com/r/PropertyManagement/comments/1yg7fz5/pms_for_corporate_housing_2_weeks_to_12_months/",
+    "engagement": 0,
+    "tags": ["PMS", "inspections", "photos", "corporate-housing", "furnished"]
+  },
+  {
+    "id": "1yejnfw",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "[Landlord - PA] tenant wants to (thankfully) leave. How to proceed?",
+    "excerpt": "Landlord considers full refund for a tenant who wants to leave after only 10 days of a lease, after spending on repairs for complaints, weighing costs against finding a better tenant quickly.",
+    "author": "unknown",
+    "date": "2026-12-06",
+    "url": "https://www.reddit.com/r/Landlord/comments/1yejnfw/landlord_pa_tenant_wants_to_thankfully_leave_how/",
+    "engagement": 0,
+    "tags": ["early-termination", "refund", "move-out", "repairs", "Pennsylvania"]
+  },
+  {
+    "id": "1yg1fc4",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Deposit required?",
+    "excerpt": "Guest booked a furnished apartment on Booking.com and received a request from the host for a separate bank transfer security deposit outside the platform, raising concerns about recourse for deductions.",
+    "author": "unknown",
+    "date": "2026-12-08",
+    "url": "https://www.reddit.com/r/Bookingcom/comments/1yg1fc4/deposit_required/",
+    "engagement": 0,
+    "tags": ["deposit", "short-term", "guest", "platform", "furnished"]
   }
 ]
