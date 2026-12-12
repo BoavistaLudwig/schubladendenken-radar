@@ -1,50 +1,26 @@
 [
   {
-    "id": "li-kent-setup-window-20261204",
+    "id": "li-gain-moveout-condition-20261210",
     "source": "LinkedIn",
     "category": "Best Practice",
-    "title": "Two-week setup window before rent starts for short-let inventory and listing",
-    "excerpt": "A property operator needed time to furnish a unit, complete an inventory, take photos and create a listing before any guests arrived. The landlord agreed to delay the start of rent by two weeks so the property could launch ready rather than under pressure from day one.",
-    "author": "Kent Housing UK",
-    "date": "2026-12-04",
-    "url": "https://www.linkedin.com/posts/kent-housing-uk_shortlet-servicedaccommodation-propertymanagement-activity-7534532368599027713-xRqA",
-    "engagement": 1,
-    "tags": ["short-let", "furnished", "inventory", "setup", "timing", "handover"]
+    "title": "Ask about bay condition at lease end when underwriting industrial buildings",
+    "excerpt": "An operator reviewing industrial and flex buildings asks three questions a rent roll does not answer: roof age and replacement cost, when each bay was last walked and what was found, and which leases end soon plus the condition those spaces will be returned in. Gaps here surface as unexpected costs at the first move-out after purchase.",
+    "author": "Gain Property Group",
+    "date": "2026-12-10",
+    "url": "https://www.linkedin.com/posts/gain-property-group_industrial-buildings-are-often-marketed-as-activity-7536791897181204481-pIOi",
+    "engagement": 0,
+    "tags": ["move-out", "condition", "inspection", "underwriting", "industrial", "evidence"]
   },
   {
-    "id": "li-rpm-deposits-20261201",
+    "id": "li-remigio-dual-rent-relocation-20261208",
     "source": "LinkedIn",
     "category": "Insight",
-    "title": "Independent landlords treat security deposits as essential protection against one bad turnover",
-    "excerpt": "Most independent housing providers own only one or two units. A single poor turnover can erase a full year of net income, which is why many view the security deposit as necessary protection rather than an optional concession that larger operators can more easily waive.",
-    "author": "Real Property Management Gold",
-    "date": "2026-12-01",
-    "url": "https://www.linkedin.com/posts/real-property-management-gold_the-unmoving-barrier-why-renters-must-treat-activity-7533557624462647297-kObv",
+    "title": "Unexpected team move leaves player paying rent in two cities",
+    "excerpt": "An NFL player claimed off waivers describes still being locked into his previous city's apartment lease while already living and paying rent in the new city, plus the logistics of retrieving a car left behind. Comments discuss early-termination fees, subletting, and preferring short-term furnished stays during uncertain periods to avoid dual long-term commitments.",
+    "author": "Nikko Remigio",
+    "date": "2026-12-08",
+    "url": "https://www.linkedin.com/posts/nikko-remigio-8b938016b_im-playing-for-the-houston-texans-now-but-activity-7536112402040467458-d5Lj",
     "engagement": 0,
-    "tags": ["deposit", "turnover", "independent-landlord", "protection", "risk"]
-  },
-  {
-    "id": "li-crestcore-rekeying-20261203",
-    "source": "LinkedIn",
-    "category": "Best Practice",
-    "title": "Rekeying and key control when tenants move out",
-    "excerpt": "After a tenant leaves, landlords should systematically check and control who still has keys. The post points to practical steps for rekeying and maintaining access security between tenancies so the next occupant starts with a clean key set.",
-    "author": "CrestCore Realty LLC",
-    "date": "2026-12-03",
-    "url": "https://www.linkedin.com/posts/crestcore-realty-llc_who-else-has-a-key-rekeying-and-key-control-activity-7534403402735337473-IH7o",
-    "engagement": 0,
-    "tags": ["keys", "rekeying", "move-out", "security", "handover", "access"]
-  },
-  {
-    "id": "li-fox-tech-checkin-20261203",
-    "source": "LinkedIn",
-    "category": "Best Practice",
-    "title": "Tech upgrades for seamless rental check-ins",
-    "excerpt": "For short-term and vacation rentals, installing keyless entry, leak sensors, smart thermostats and reliable Wi-Fi ahead of peak periods reduces coordination hassle and protects against issues during guest arrivals and turnovers.",
-    "author": "Fox Property Management",
-    "date": "2026-12-03",
-    "url": "https://www.linkedin.com/posts/fox-property-management_foxpropertymanagement-sundanceboulder-activity-7534375940173250560-v0nN",
-    "engagement": 0,
-    "tags": ["check-in", "short-term", "tech", "keys", "sensors", "best-practice"]
+    "tags": ["relocation", "lease", "early-exit", "dual-rent", "furnished", "negotiation"]
   }
 ]
