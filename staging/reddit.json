@@ -1,86 +1,74 @@
 [
   {
-    "id": "1yhxfa5",
+    "id": "1ye5k1a",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "[California] It’s been 24 days and landlord now says she needs more time to return deposit",
-    "excerpt": "Tenant reports no deposit return or itemized statement 24 days after move-out in California. Landlord now wants more time to assess scratches on a 10-year-old fridge and a garage door issue, despite the 21-day deadline having passed.",
+    "title": "[GA] Landlord kept my entire deposit and sent me a handwritten list of \"damages\" — do I have a case for small claims?",
+    "excerpt": "Georgia tenant left the unit cleaner than at move-in with timestamped photos, but landlord delayed and later provided only a handwritten deductions list covering the full deposit plus more, including for aging carpet and key replacement despite signed key return acknowledgment. Discusses evidence strength and state timelines for itemized statements.",
     "author": "unknown",
-    "date": "2026-12-11",
-    "url": "https://www.reddit.com/r/Tenant/comments/1yhxfa5/california_its_been_24_days_and_landlord_now_says/",
+    "date": "2026-12-06",
+    "url": "https://www.reddit.com/r/Renters/comments/1ye5k1a/ga_landlord_kept_my_entire_deposit_and_sent_me_a/",
     "engagement": 0,
-    "tags": ["deposit", "deadline", "damage", "dispute", "California"]
+    "tags": ["deposit", "evidence", "photos", "dispute", "Georgia", "documentation"]
   },
   {
-    "id": "1yg3lxn",
+    "id": "1yeubnu",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "what do I do about getting my deposit back when property management track record is for the housemates to pass it along?",
-    "excerpt": "California housemate worries about recovering deposit after giving notice due to conflict; property management leaves deposit transfer to remaining housemates rather than handling it directly, raising risk of disputes or withholding.",
+    "title": "(Columbus, OH) Landlord ghosted after move-out. Am I crazy to pursue complaint in small claims court?",
+    "excerpt": "Ohio tenant returned keys with forwarding address via registered mail after early vacate, but received neither deposit nor itemized deductions past the 30-day statutory window despite repeated contact. Highlights certified demand letters and potential double damages in small claims.",
+    "author": "unknown",
+    "date": "2026-12-07",
+    "url": "https://www.reddit.com/r/Renters/comments/1yeubnu/columbus_oh_landlord_ghosted_after_moveout_am_i/",
+    "engagement": 0,
+    "tags": ["deposit", "deadline", "ghosting", "small-claims", "Ohio", "evidence"]
+  },
+  {
+    "id": "1yg03f2",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Tenancy deposit schemes allow landlords to hold security deposit for 2 months! (England)",
+    "excerpt": "English tenant notes that after requesting deposit refund, the scheme gives the landlord until mid-January to respond, creating multi-month delays post-tenancy. Landlord claimed floor damage under fridge with no valid inventory, complicating quick resolution amid rising living costs.",
     "author": "unknown",
     "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/PropertyManagement/comments/1yg3lxn/what_do_i_do_about_getting_my_deposit_back_when/",
+    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yg03f2/tenancy_deposit_schemes_allow_landlords_to_hold/",
     "engagement": 0,
-    "tags": ["deposit", "housemates", "property-management", "dispute", "California"]
+    "tags": ["deposit", "scheme", "inventory", "delay", "England", "dispute"]
   },
   {
-    "id": "1yhfglo",
+    "id": "1yenpjc",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Landlord says she’ll only return my €600 deposit once she finds a new tenant – is this normal?",
-    "excerpt": "Dublin room renter moved out after notice but landlord refuses to return cash deposit until a new tenant is found, citing lack of funds for Christmas and low interest in the listing.",
+    "title": "Travel nursing housing advice",
+    "excerpt": "Travel nurse arrived at a Furnished Finder listing that advertised kitchen, bath, and linen essentials but found dirty cookware, no towels, and incomplete bedding. Host supplied only minimal cheap replacements after request, underscoring listing-reality gaps for mid-term furnished stays.",
+    "author": "unknown",
+    "date": "2026-12-06",
+    "url": "https://www.reddit.com/r/FurnishedFinder/comments/1yenpjc/travel_nursing_housing_advice/",
+    "engagement": 0,
+    "tags": ["furnished", "Furnished-Finder", "essentials", "move-in", "listing", "travel-nurse"]
+  },
+  {
+    "id": "1yhq9o5",
+    "source": "Reddit",
+    "category": "Insight",
+    "title": "(WI) - Security Deposit deadline",
+    "excerpt": "Wisconsin tenants who vacated after a non-curable 14-day notice ask whether the usual 21-day deposit return deadline still applies. They lack a forwarding address and seek pickup arrangements while landlord delays status updates.",
     "author": "unknown",
     "date": "2026-12-10",
-    "url": "https://www.reddit.com/r/RentingInDublin/comments/1yhfglo/landlord_says_shell_only_return_my_600_deposit/",
+    "url": "https://www.reddit.com/r/Renters/comments/1yhq9o5/wi_security_deposit_deadline/",
     "engagement": 0,
-    "tags": ["deposit", "withholding", "room-rental", "dispute", "Dublin"]
+    "tags": ["deposit", "deadline", "notice-to-vacate", "Wisconsin", "timeline"]
   },
   {
-    "id": "1ye5ab8",
-    "source": "Reddit",
-    "category": "Insight",
-    "title": "Questions about my liability for this dump",
-    "excerpt": "Long-term tenant in an unupdated Boise townhome asks whether the landlord can charge for aging flooring and carpet at move-out when the unit will be renovated anyway to match other properties in the complex.",
-    "author": "unknown",
-    "date": "2026-12-06",
-    "url": "https://www.reddit.com/r/Tenant/comments/1ye5ab8/questions_about_my_liability_for_this_dump/",
-    "engagement": 0,
-    "tags": ["deposit", "wear-and-tear", "renovation", "liability", "Idaho"]
-  },
-  {
-    "id": "1yg7fz5",
-    "source": "Reddit",
-    "category": "Idea",
-    "title": "PMS for corporate housing (2 weeks to 12 months, B2B, mix of owned + sublet units)? What do you use?",
-    "excerpt": "Operator of mid-term corporate housing seeks property management software that handles rolling monthly company invoices, deposits, sublet margins, and external partner inspections with photos, beyond standard short-term tools.",
-    "author": "unknown",
-    "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/PropertyManagement/comments/1yg7fz5/pms_for_corporate_housing_2_weeks_to_12_months/",
-    "engagement": 0,
-    "tags": ["PMS", "inspections", "photos", "corporate-housing", "furnished"]
-  },
-  {
-    "id": "1yejnfw",
-    "source": "Reddit",
-    "category": "Insight",
-    "title": "[Landlord - PA] tenant wants to (thankfully) leave. How to proceed?",
-    "excerpt": "Landlord considers full refund for a tenant who wants to leave after only 10 days of a lease, after spending on repairs for complaints, weighing costs against finding a better tenant quickly.",
-    "author": "unknown",
-    "date": "2026-12-06",
-    "url": "https://www.reddit.com/r/Landlord/comments/1yejnfw/landlord_pa_tenant_wants_to_thankfully_leave_how/",
-    "engagement": 0,
-    "tags": ["early-termination", "refund", "move-out", "repairs", "Pennsylvania"]
-  },
-  {
-    "id": "1yg1fc4",
+    "id": "1yhhowg",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Deposit required?",
-    "excerpt": "Guest booked a furnished apartment on Booking.com and received a request from the host for a separate bank transfer security deposit outside the platform, raising concerns about recourse for deductions.",
+    "title": "[MD] Landlord's check bounced",
+    "excerpt": "Maryland tenants finally received a check for remaining rent and deposit after months and a demand letter, only for it to bounce. They weigh small claims limits versus full district court amount and plan an AG complaint.",
     "author": "unknown",
-    "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/Bookingcom/comments/1yg1fc4/deposit_required/",
+    "date": "2026-12-10",
+    "url": "https://www.reddit.com/r/Renters/comments/1yhhowg/md_landlords_check_bounced/",
     "engagement": 0,
-    "tags": ["deposit", "short-term", "guest", "platform", "furnished"]
+    "tags": ["deposit", "bounced-check", "demand-letter", "small-claims", "Maryland"]
   }
 ]
