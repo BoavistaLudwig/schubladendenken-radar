@@ -1,74 +1,62 @@
 [
   {
-    "id": "1ye5k1a",
+    "id": "1yhxfa5",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "[GA] Landlord kept my entire deposit and sent me a handwritten list of \"damages\" — do I have a case for small claims?",
-    "excerpt": "Georgia tenant left the unit cleaner than at move-in with timestamped photos, but landlord delayed and later provided only a handwritten deductions list covering the full deposit plus more, including for aging carpet and key replacement despite signed key return acknowledgment. Discusses evidence strength and state timelines for itemized statements.",
+    "title": "[California] It’s been 24 days and landlord now says she needs more time to return deposit",
+    "excerpt": "California tenants moved out 24 days ago but received no deposit refund or itemized statement. Landlord later cited delays and proposed charges such as for a garage door; community notes highlight the 21-day deadline, AB 2801 photo requirements for move-in and move-out, and potential for treble damages.",
     "author": "unknown",
-    "date": "2026-12-06",
-    "url": "https://www.reddit.com/r/Renters/comments/1ye5k1a/ga_landlord_kept_my_entire_deposit_and_sent_me_a/",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/Tenant/comments/1yhxfa5/california_its_been_24_days_and_landlord_now_says/",
     "engagement": 0,
-    "tags": ["deposit", "evidence", "photos", "dispute", "Georgia", "documentation"]
+    "tags": ["deposit", "deadline", "itemized", "photos", "California", "dispute"]
   },
   {
-    "id": "1yeubnu",
+    "id": "1yejnfw",
     "source": "Reddit",
-    "category": "Complaint",
-    "title": "(Columbus, OH) Landlord ghosted after move-out. Am I crazy to pursue complaint in small claims court?",
-    "excerpt": "Ohio tenant returned keys with forwarding address via registered mail after early vacate, but received neither deposit nor itemized deductions past the 30-day statutory window despite repeated contact. Highlights certified demand letters and potential double damages in small claims.",
+    "category": "Best Practice",
+    "title": "[Landlord - PA] tenant wants to (thankfully) leave. How to proceed?",
+    "excerpt": "Pennsylvania landlord asks how to handle an early departing tenant. Responses recommend prorating rent, conducting a move-out inspection, refunding the deposit after keys are returned in line with state law, and always using signed move-in condition forms with photos.",
     "author": "unknown",
     "date": "2026-12-07",
-    "url": "https://www.reddit.com/r/Renters/comments/1yeubnu/columbus_oh_landlord_ghosted_after_moveout_am_i/",
+    "url": "https://www.reddit.com/r/Landlord/comments/1yejnfw/landlord_pa_tenant_wants_to_thankfully_leave_how/",
     "engagement": 0,
-    "tags": ["deposit", "deadline", "ghosting", "small-claims", "Ohio", "evidence"]
+    "tags": ["move-out", "inspection", "deposit", "condition-form", "photos", "Pennsylvania"]
   },
   {
-    "id": "1yg03f2",
+    "id": "1yf8ar5",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Tenancy deposit schemes allow landlords to hold security deposit for 2 months! (England)",
-    "excerpt": "English tenant notes that after requesting deposit refund, the scheme gives the landlord until mid-January to respond, creating multi-month delays post-tenancy. Landlord claimed floor damage under fridge with no valid inventory, complicating quick resolution amid rising living costs.",
+    "title": "Landlord is threatening me with further security deposit charges in writing if I dispute the current charges.",
+    "excerpt": "Chicago tenant negotiated lower cleaning and painting amounts by text during move-out, yet the landlord later billed higher figures, claimed the texts were deleted, and threatened additional charges for smells or other issues if the tenant disputed. Underscores the value of clear written records and proper itemization.",
+    "author": "unknown",
+    "date": "2026-12-07",
+    "url": "https://www.reddit.com/r/chicagoapartments/comments/1yf8ar5/landlord_is_threatening_me_with_further_security/",
+    "engagement": 0,
+    "tags": ["deposit", "dispute", "itemized", "texts", "Chicago", "threats"]
+  },
+  {
+    "id": "1yhxnmw",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "[OH] landlord is trying to charge me what I think is an excessive amount for repairs",
+    "excerpt": "Ohio tenant challenges high post-move-out charges for minor wall screws, residual dust, and bathroom hardware after clearing all belongings. Tenant notes a pattern of cleaning fees even after self-cleaning and shares the landlord’s photos while seeking views on what counts as reasonable versus wear and tear.",
+    "author": "unknown",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/Renters/comments/1yhxnmw/oh_landlord_is_trying_to_charge_me_what_i_think/",
+    "engagement": 0,
+    "tags": ["deposit", "damages", "cleaning", "excessive", "Ohio", "dispute"]
+  },
+  {
+    "id": "1yfg1qo",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Almost 4k for deodorizing? How do I fight this? (SC)",
+    "excerpt": "South Carolina tenant received a nearly $4,000 deodorizing charge categorized under carpets after move-out, even though the carpet itself was replaced at no cost because it was older than five years. Advice focuses on demanding actual receipts for at-cost work and using small claims if charges exceed normal wear and tear.",
     "author": "unknown",
     "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yg03f2/tenancy_deposit_schemes_allow_landlords_to_hold/",
+    "url": "https://www.reddit.com/r/Renters/comments/1yfg1qo/almost_4k_for_deodorizing_how_do_i_fight_this/",
     "engagement": 0,
-    "tags": ["deposit", "scheme", "inventory", "delay", "England", "dispute"]
-  },
-  {
-    "id": "1yenpjc",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "Travel nursing housing advice",
-    "excerpt": "Travel nurse arrived at a Furnished Finder listing that advertised kitchen, bath, and linen essentials but found dirty cookware, no towels, and incomplete bedding. Host supplied only minimal cheap replacements after request, underscoring listing-reality gaps for mid-term furnished stays.",
-    "author": "unknown",
-    "date": "2026-12-06",
-    "url": "https://www.reddit.com/r/FurnishedFinder/comments/1yenpjc/travel_nursing_housing_advice/",
-    "engagement": 0,
-    "tags": ["furnished", "Furnished-Finder", "essentials", "move-in", "listing", "travel-nurse"]
-  },
-  {
-    "id": "1yhq9o5",
-    "source": "Reddit",
-    "category": "Insight",
-    "title": "(WI) - Security Deposit deadline",
-    "excerpt": "Wisconsin tenants who vacated after a non-curable 14-day notice ask whether the usual 21-day deposit return deadline still applies. They lack a forwarding address and seek pickup arrangements while landlord delays status updates.",
-    "author": "unknown",
-    "date": "2026-12-10",
-    "url": "https://www.reddit.com/r/Renters/comments/1yhq9o5/wi_security_deposit_deadline/",
-    "engagement": 0,
-    "tags": ["deposit", "deadline", "notice-to-vacate", "Wisconsin", "timeline"]
-  },
-  {
-    "id": "1yhhowg",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "[MD] Landlord's check bounced",
-    "excerpt": "Maryland tenants finally received a check for remaining rent and deposit after months and a demand letter, only for it to bounce. They weigh small claims limits versus full district court amount and plan an AG complaint.",
-    "author": "unknown",
-    "date": "2026-12-10",
-    "url": "https://www.reddit.com/r/Renters/comments/1yhhowg/md_landlords_check_bounced/",
-    "engagement": 0,
-    "tags": ["deposit", "bounced-check", "demand-letter", "small-claims", "Maryland"]
+    "tags": ["deposit", "deodorizing", "receipts", "excessive", "South-Carolina", "dispute"]
   }
 ]
