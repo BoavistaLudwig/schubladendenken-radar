@@ -1,155 +1,96 @@
 [
   {
-    "id": "2129327994078732468",
+    "id": "2132358065135763568",
     "source": "X",
     "category": "Complaint",
-    "title": "Host hit by retaliatory review after proven damage claim",
-    "excerpt": "A 10-year Airbnb Superhost says a guest left a 2-star review after damaging the place; the host documented the damage and Airbnb paid a $200 damage protection claim, but the review stays up and hurts the rating.",
-    "author": "@ncsvvic777",
-    "date": "2026-12-05",
-    "url": "https://x.com/ncsvvic777/status/2129327994078732468",
+    "title": "AirCover paid the damage, but the guest's retaliatory review stays up",
+    "excerpt": "A host says a guest damaged the property and threatened a bad review when asked to pay. AirCover approved the claim after reviewing the damage, but Airbnb support won't remove the retaliatory review that is hurting the listing.",
+    "author": "@v_delcastillo",
+    "date": "2026-12-14",
+    "url": "https://x.com/v_delcastillo/status/2132358065135763568",
     "engagement": 0,
     "tags": [
-      "airbnb",
+      "Airbnb",
+      "host",
+      "AirCover",
       "damage claim",
-      "reviews",
-      "host"
+      "retaliatory review",
+      "support"
     ]
   },
   {
-    "id": "2129717380100342125",
+    "id": "2132098819365982329",
     "source": "X",
     "category": "Complaint",
-    "title": "Guest check-in to an unstocked Airbnb",
-    "excerpt": "A one-night Airbnb guest found a self check-in apartment with empty cabinets and no toilet paper or paper towels, apparently from a new host.",
-    "author": "@Wolfhound89",
-    "date": "2026-12-06",
-    "url": "https://x.com/Wolfhound89/status/2129717380100342125",
+    "title": "Host stuck 15 days waiting on Airbnb after guest retaliates over damage",
+    "excerpt": "A host has waited 15 days for Airbnb's specialised team to respond about a guest retaliating over damage they caused, and says the listing has had no bookings in the meantime.",
+    "author": "@KarttikayBansal",
+    "date": "2026-12-13",
+    "url": "https://x.com/KarttikayBansal/status/2132098819365982329",
     "engagement": 0,
     "tags": [
-      "airbnb",
-      "guest",
-      "check-in",
-      "missing items"
+      "Airbnb",
+      "host",
+      "damage",
+      "retaliation",
+      "support delay",
+      "lost bookings"
     ]
   },
   {
-    "id": "2129336877081616806",
+    "id": "2132234627238482375",
     "source": "X",
     "category": "Best Practice",
-    "title": "Win deposit disputes on move-in day",
-    "excerpt": "A Phoenix rental investor videos every room (walls, floors, appliances, under sinks) before handing over keys and has the tenant sign the checklist.",
-    "author": "@wealthcrush11",
-    "date": "2026-12-05",
-    "url": "https://x.com/wealthcrush11/status/2129336877081616806",
-    "engagement": 0,
+    "title": "STR host charges damage from a pre-signed rate list",
+    "excerpt": "A short-term rental host says damage charges are based on a fixed list of prevailing rates that guests sign in advance, rather than the actual repair cost.",
+    "author": "@Mike_Lavag",
+    "date": "2026-12-13",
+    "url": "https://x.com/Mike_Lavag/status/2132234627238482375",
+    "engagement": 1,
     "tags": [
-      "move-in",
-      "video evidence",
-      "checklist",
-      "deposit"
+      "short-term rental",
+      "host",
+      "damage charges",
+      "rate list",
+      "pre-agreed terms"
     ]
   },
   {
-    "id": "2129221714198266148",
+    "id": "2132223644910731545",
     "source": "X",
-    "category": "Insight",
-    "title": "PM weighing deposit alternatives like Obligo",
-    "excerpt": "A multi-state property manager is considering a deposit payment-plan product because applicants are cash-light, and wants to understand non-payment risk at move-out and trust-fund compliance.",
-    "author": "@ChrisTwiggsPM",
-    "date": "2026-12-05",
-    "url": "https://x.com/ChrisTwiggsPM/status/2129221714198266148",
-    "engagement": 2,
+    "category": "Best Practice",
+    "title": "Landlord: move-in and move-out photos settle most deposit fights",
+    "excerpt": "A landlord notes that scuff marks are usually normal wear and tear and a dirty oven is a cleaning issue, not grounds to keep a full deposit; move-in and move-out photos plus an itemized list sent before the legal deadline resolve most disputes.",
+    "author": "@SidWasHere912",
+    "date": "2026-12-13",
+    "url": "https://x.com/SidWasHere912/status/2132223644910731545",
+    "engagement": 0,
     "tags": [
-      "property manager",
-      "deposit alternative",
-      "compliance",
+      "landlord",
+      "deposit",
+      "wear and tear",
+      "photos",
+      "itemized list",
       "move-out"
     ]
   },
   {
-    "id": "2129287074175943058",
-    "source": "X",
-    "category": "Complaint",
-    "title": "Agency move-out inspection missed damages",
-    "excerpt": "An NRI landlord says their rental agency skipped a proper move-out inspection; damages and leaks later reported by new tenants were missing from the report, and deductions were made without consent.",
-    "author": "@KukadiyaNitin",
-    "date": "2026-12-05",
-    "url": "https://x.com/KukadiyaNitin/status/2129287074175943058",
-    "engagement": 0,
-    "tags": [
-      "move-out inspection",
-      "damage",
-      "agency",
-      "deductions"
-    ]
-  },
-  {
-    "id": "2129214215231525307",
-    "source": "X",
-    "category": "Idea",
-    "title": "Tiny repair log for small landlords",
-    "excerpt": "Small landlords keep repair history in plumber text threads and receipt shoeboxes, which fails in deposit disputes; idea: snap a receipt, tag the unit, about $12/month.",
-    "author": "@tedan",
-    "date": "2026-12-05",
-    "url": "https://x.com/tedan/status/2129214215231525307",
-    "engagement": 0,
-    "tags": [
-      "repair log",
-      "documentation",
-      "small landlords",
-      "deposit dispute"
-    ]
-  },
-  {
-    "id": "2129242716026425605",
-    "source": "X",
-    "category": "Best Practice",
-    "title": "One folder per rental, including move-in photos",
-    "excerpt": "An experienced investor keeps a single folder per rental with lease, move-in photos, insurance, warranties, repair log and contractor contacts.",
-    "author": "@johnrblackburn",
-    "date": "2026-12-05",
-    "url": "https://x.com/johnrblackburn/status/2129242716026425605",
-    "engagement": 0,
-    "tags": [
-      "documentation",
-      "move-in photos",
-      "organization",
-      "landlord"
-    ]
-  },
-  {
-    "id": "2129355070303343064",
+    "id": "2131797488910692657",
     "source": "X",
     "category": "Insight",
-    "title": "UK agents can't charge for abandoned item removal",
-    "excerpt": "Under England's Tenant Fees Act, fees like removal of abandoned items and fair wear and tear can't be deducted; tenants should ask for the charge in writing and escalate to Trading Standards or the deposit scheme.",
-    "author": "@adrianonsio",
-    "date": "2026-12-05",
-    "url": "https://x.com/adrianonsio/status/2129355070303343064",
-    "engagement": 1,
+    "title": "Massachusetts requires a written condition report within 10 days",
+    "excerpt": "In Massachusetts, a landlord who takes a security deposit must give the tenant a written condition report listing existing damage within 10 days of move-in; damage on that list can't be deducted from the deposit later.",
+    "author": "@stellarbuilds",
+    "date": "2026-12-12",
+    "url": "https://x.com/stellarbuilds/status/2131797488910692657",
+    "engagement": 0,
     "tags": [
-      "uk",
-      "tenant fees act",
-      "wear and tear",
-      "deposit"
-    ]
-  },
-  {
-    "id": "2129535074165207274",
-    "source": "X",
-    "category": "Insight",
-    "title": "Japan move-out cleaning charges need explicit terms",
-    "excerpt": "In Japan, move-out cleaning and AC cleaning usually can't be charged unless clearly stated in the contract's special terms; national guidelines treat ordinary wear as the landlord's cost and set wallpaper life at 6 years.",
-    "author": "@AnishJaitwar",
-    "date": "2026-12-06",
-    "url": "https://x.com/AnishJaitwar/status/2129535074165207274",
-    "engagement": 1,
-    "tags": [
-      "japan",
-      "move-out charges",
-      "wear and tear",
-      "contracts"
+      "Massachusetts",
+      "condition report",
+      "move-in",
+      "security deposit",
+      "regulation",
+      "documentation"
     ]
   }
 ]
