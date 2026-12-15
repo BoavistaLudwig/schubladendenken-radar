@@ -1,96 +1,106 @@
 [
   {
-    "id": "2132358065135763568",
-    "source": "X",
-    "category": "Complaint",
-    "title": "AirCover paid the damage, but the guest's retaliatory review stays up",
-    "excerpt": "A host says a guest damaged the property and threatened a bad review when asked to pay. AirCover approved the claim after reviewing the damage, but Airbnb support won't remove the retaliatory review that is hurting the listing.",
-    "author": "@v_delcastillo",
-    "date": "2026-12-14",
-    "url": "https://x.com/v_delcastillo/status/2132358065135763568",
-    "engagement": 0,
-    "tags": [
-      "Airbnb",
-      "host",
-      "AirCover",
-      "damage claim",
-      "retaliatory review",
-      "support"
-    ]
-  },
-  {
-    "id": "2132098819365982329",
-    "source": "X",
-    "category": "Complaint",
-    "title": "Host stuck 15 days waiting on Airbnb after guest retaliates over damage",
-    "excerpt": "A host has waited 15 days for Airbnb's specialised team to respond about a guest retaliating over damage they caused, and says the listing has had no bookings in the meantime.",
-    "author": "@KarttikayBansal",
-    "date": "2026-12-13",
-    "url": "https://x.com/KarttikayBansal/status/2132098819365982329",
-    "engagement": 0,
-    "tags": [
-      "Airbnb",
-      "host",
-      "damage",
-      "retaliation",
-      "support delay",
-      "lost bookings"
-    ]
-  },
-  {
-    "id": "2132234627238482375",
+    "id": "2132155360459083816",
     "source": "X",
     "category": "Best Practice",
-    "title": "STR host charges damage from a pre-signed rate list",
-    "excerpt": "A short-term rental host says damage charges are based on a fixed list of prevailing rates that guests sign in advance, rather than the actual repair cost.",
-    "author": "@Mike_Lavag",
+    "title": "Deposit disputes are won on paperwork",
+    "excerpt": "A legal commenter describes a landlord who kept a full deposit for cleaning without photos or invoices; the tenant had both and won. Whoever documents the condition wins the dispute.",
+    "author": "@NorrisLegal",
     "date": "2026-12-13",
-    "url": "https://x.com/Mike_Lavag/status/2132234627238482375",
+    "url": "https://x.com/NorrisLegal/status/2132155360459083816",
+    "engagement": 0,
+    "tags": [
+      "deposit",
+      "evidence",
+      "documentation",
+      "cleaning"
+    ]
+  },
+  {
+    "id": "2132586816952045749",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Without a move-in inspection, tenants are left guessing",
+    "excerpt": "Reply to a deposit-deduction story: skipping a move-in inspection lets the landlord keep the tenant guessing about charges, so document everything at the start.",
+    "author": "@JuanCarlos55761",
+    "date": "2026-12-14",
+    "url": "https://x.com/JuanCarlos55761/status/2132586816952045749",
     "engagement": 1,
     "tags": [
-      "short-term rental",
-      "host",
-      "damage charges",
-      "rate list",
-      "pre-agreed terms"
+      "move-in",
+      "inspection",
+      "deposit",
+      "documentation"
     ]
   },
   {
-    "id": "2132223644910731545",
+    "id": "2132470772610560242",
+    "source": "X",
+    "category": "Complaint",
+    "title": "A handyman tenant faces another landlord trying to keep the deposit",
+    "excerpt": "A tenant who says he always leaves homes as he found them, and got full deposits back from his last two landlords, says his current landlord is again trying to withhold it.",
+    "author": "@Vincentinz",
+    "date": "2026-12-14",
+    "url": "https://x.com/Vincentinz/status/2132470772610560242",
+    "engagement": 4,
+    "tags": [
+      "deposit",
+      "move-out",
+      "tenant",
+      "dispute"
+    ]
+  },
+  {
+    "id": "2132130050996605026",
+    "source": "X",
+    "category": "Idea",
+    "title": "Catch cleaner misses on same-day turnovers",
+    "excerpt": "Hosts ask how to catch small misses on same-day turnovers, like unswapped towels, missing supplies or items left by the last guest. Cleaner photos can be turned into a checklist, but someone still has to check the room.",
+    "author": "@jeffchheuy",
+    "date": "2026-12-13",
+    "url": "https://x.com/jeffchheuy/status/2132130050996605026",
+    "engagement": 0,
+    "tags": [
+      "turnover",
+      "cleaning",
+      "checklist",
+      "photos",
+      "STR"
+    ]
+  },
+  {
+    "id": "2132261535971979395",
+    "source": "X",
+    "category": "Idea",
+    "title": "Turn move-in photos into a dated room-by-room report",
+    "excerpt": "A tip for renters: on move-in day, photograph each room and turn the photos into a dated, room-by-room list of every scuff, stain, crack and broken item, then email it to the landlord to protect the deposit.",
+    "author": "@everyprompt_",
+    "date": "2026-12-13",
+    "url": "https://x.com/everyprompt_/status/2132261535971979395",
+    "engagement": 0,
+    "tags": [
+      "move-in",
+      "photos",
+      "inventory report",
+      "deposit",
+      "AI"
+    ]
+  },
+  {
+    "id": "2132582847500390899",
     "source": "X",
     "category": "Best Practice",
-    "title": "Landlord: move-in and move-out photos settle most deposit fights",
-    "excerpt": "A landlord notes that scuff marks are usually normal wear and tear and a dirty oven is a cleaning issue, not grounds to keep a full deposit; move-in and move-out photos plus an itemized list sent before the legal deadline resolve most disputes.",
-    "author": "@SidWasHere912",
-    "date": "2026-12-13",
-    "url": "https://x.com/SidWasHere912/status/2132223644910731545",
+    "title": "A year-end review of what broke and which guest issues repeated",
+    "excerpt": "A short-term rental co-host suggests a year-end review for each property: what broke more than once, which vendors to keep, and which guest issues recurred. Then change one thing before January.",
+    "author": "@NSCohost",
+    "date": "2026-12-14",
+    "url": "https://x.com/NSCohost/status/2132582847500390899",
     "engagement": 0,
     "tags": [
-      "landlord",
-      "deposit",
-      "wear and tear",
-      "photos",
-      "itemized list",
-      "move-out"
-    ]
-  },
-  {
-    "id": "2131797488910692657",
-    "source": "X",
-    "category": "Insight",
-    "title": "Massachusetts requires a written condition report within 10 days",
-    "excerpt": "In Massachusetts, a landlord who takes a security deposit must give the tenant a written condition report listing existing damage within 10 days of move-in; damage on that list can't be deducted from the deposit later.",
-    "author": "@stellarbuilds",
-    "date": "2026-12-12",
-    "url": "https://x.com/stellarbuilds/status/2131797488910692657",
-    "engagement": 0,
-    "tags": [
-      "Massachusetts",
-      "condition report",
-      "move-in",
-      "security deposit",
-      "regulation",
-      "documentation"
+      "STR",
+      "maintenance",
+      "property management",
+      "review"
     ]
   }
 ]
