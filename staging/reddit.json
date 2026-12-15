@@ -1,62 +1,50 @@
 [
   {
-    "id": "1yhxfa5",
+    "id": "1yhfglo",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "[California] It’s been 24 days and landlord now says she needs more time to return deposit",
-    "excerpt": "California tenants moved out 24 days ago but received no deposit refund or itemized statement. Landlord later cited delays and proposed charges such as for a garage door; community notes highlight the 21-day deadline, AB 2801 photo requirements for move-in and move-out, and potential for treble damages.",
+    "title": "Landlord says she’ll only return my €600 deposit once she finds a new tenant – is this normal?",
+    "excerpt": "Dublin room tenant paid a cash deposit and first month's rent, moved out after giving notice, but the landlord says she spent the money and will return the deposit only after finding a new renter for Christmas. Commenters note this is not normal, deposits are not the landlord's to spend, and small claims is an option for such licensee situations.",
     "author": "unknown",
-    "date": "2026-12-11",
-    "url": "https://www.reddit.com/r/Tenant/comments/1yhxfa5/california_its_been_24_days_and_landlord_now_says/",
+    "date": "2026-12-10",
+    "url": "https://www.reddit.com/r/RentingInDublin/comments/1yhfglo/landlord_says_shell_only_return_my_600_deposit/",
     "engagement": 0,
-    "tags": ["deposit", "deadline", "itemized", "photos", "California", "dispute"]
+    "tags": ["deposit", "move-out", "cash", "dispute", "Ireland", "licensee"]
   },
   {
-    "id": "1yejnfw",
-    "source": "Reddit",
-    "category": "Best Practice",
-    "title": "[Landlord - PA] tenant wants to (thankfully) leave. How to proceed?",
-    "excerpt": "Pennsylvania landlord asks how to handle an early departing tenant. Responses recommend prorating rent, conducting a move-out inspection, refunding the deposit after keys are returned in line with state law, and always using signed move-in condition forms with photos.",
-    "author": "unknown",
-    "date": "2026-12-07",
-    "url": "https://www.reddit.com/r/Landlord/comments/1yejnfw/landlord_pa_tenant_wants_to_thankfully_leave_how/",
-    "engagement": 0,
-    "tags": ["move-out", "inspection", "deposit", "condition-form", "photos", "Pennsylvania"]
-  },
-  {
-    "id": "1yf8ar5",
+    "id": "1yg03f2",
     "source": "Reddit",
     "category": "Complaint",
-    "title": "Landlord is threatening me with further security deposit charges in writing if I dispute the current charges.",
-    "excerpt": "Chicago tenant negotiated lower cleaning and painting amounts by text during move-out, yet the landlord later billed higher figures, claimed the texts were deleted, and threatened additional charges for smells or other issues if the tenant disputed. Underscores the value of clear written records and proper itemization.",
-    "author": "unknown",
-    "date": "2026-12-07",
-    "url": "https://www.reddit.com/r/chicagoapartments/comments/1yf8ar5/landlord_is_threatening_me_with_further_security/",
-    "engagement": 0,
-    "tags": ["deposit", "dispute", "itemized", "texts", "Chicago", "threats"]
-  },
-  {
-    "id": "1yhxnmw",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "[OH] landlord is trying to charge me what I think is an excessive amount for repairs",
-    "excerpt": "Ohio tenant challenges high post-move-out charges for minor wall screws, residual dust, and bathroom hardware after clearing all belongings. Tenant notes a pattern of cleaning fees even after self-cleaning and shares the landlord’s photos while seeking views on what counts as reasonable versus wear and tear.",
-    "author": "unknown",
-    "date": "2026-12-11",
-    "url": "https://www.reddit.com/r/Renters/comments/1yhxnmw/oh_landlord_is_trying_to_charge_me_what_i_think/",
-    "engagement": 0,
-    "tags": ["deposit", "damages", "cleaning", "excessive", "Ohio", "dispute"]
-  },
-  {
-    "id": "1yfg1qo",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "Almost 4k for deodorizing? How do I fight this? (SC)",
-    "excerpt": "South Carolina tenant received a nearly $4,000 deodorizing charge categorized under carpets after move-out, even though the carpet itself was replaced at no cost because it was older than five years. Advice focuses on demanding actual receipts for at-cost work and using small claims if charges exceed normal wear and tear.",
+    "title": "Tenancy deposit schemes allow landlords to hold security deposit for 2 months! (England)",
+    "excerpt": "After a tenancy ended in early November, the tenant requested a refund through the deposit scheme portal. The scheme gives the landlord until early January to respond, potentially delaying the return for months even though there is no valid inventory for claimed floor damage under the fridge.",
     "author": "unknown",
     "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/Renters/comments/1yfg1qo/almost_4k_for_deodorizing_how_do_i_fight_this/",
+    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yg03f2/tenancy_deposit_schemes_allow_landlords_to_hold/",
     "engagement": 0,
-    "tags": ["deposit", "deodorizing", "receipts", "excessive", "South-Carolina", "dispute"]
+    "tags": ["deposit", "TDS", "timeline", "inventory", "UK", "dispute"]
+  },
+  {
+    "id": "1yfkdo1",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Moved into a Cockroach Infestation in MI",
+    "excerpt": "Michigan tenants discovered a significant cockroach infestation shortly after move-in. They documented it with photos, videos and maintenance requests. Management is treating the issue but has suggested the tenants may have introduced the pests during the move, raising questions about habitability and evidence.",
+    "author": "unknown",
+    "date": "2026-12-08",
+    "url": "https://www.reddit.com/r/renting/comments/1yfkdo1/moved_into_a_cockroach_infestation_in_mi/",
+    "engagement": 0,
+    "tags": ["move-in", "pest", "evidence", "habitability", "Michigan", "dispute"]
+  },
+  {
+    "id": "1yjhmae",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Colorado laws on security deposits",
+    "excerpt": "Tenant moved out early from a shared house after a falling out with roommates. Only one person signed the lease. They cleaned, took photos, but the lease signer has not responded about the security deposit status or whether the other roommate overstayed. Seeking advice on recovering their share under Colorado law without being on the lease.",
+    "author": "unknown",
+    "date": "2026-12-13",
+    "url": "https://www.reddit.com/r/renting/comments/1yjhmae/colorado_laws_on_security_deposits/",
+    "engagement": 0,
+    "tags": ["deposit", "roommates", "move-out", "photos", "Colorado", "evidence"]
   }
 ]
