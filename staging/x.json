@@ -1,106 +1,59 @@
 [
   {
-    "id": "2132155360459083816",
+    "id": "2133081271689695393",
     "source": "X",
-    "category": "Best Practice",
-    "title": "Deposit disputes are won on paperwork",
-    "excerpt": "A legal commenter describes a landlord who kept a full deposit for cleaning without photos or invoices; the tenant had both and won. Whoever documents the condition wins the dispute.",
-    "author": "@NorrisLegal",
-    "date": "2026-12-13",
-    "url": "https://x.com/NorrisLegal/status/2132155360459083816",
+    "category": "Complaint",
+    "title": "Superhost stuck in a damage claim that has been paid but never closed",
+    "excerpt": "A Bangkok host with about 10 years on Airbnb says a paid claim is still open after more than 70 emails, a review check is on hold, and their Superhost status is at risk while the guest has moved on.",
+    "author": "@JackFrootBKK",
+    "date": "2026-12-16",
+    "url": "https://x.com/JackFrootBKK/status/2133081271689695393",
     "engagement": 0,
     "tags": [
-      "deposit",
-      "evidence",
-      "documentation",
-      "cleaning"
+      "Airbnb",
+      "host",
+      "damage claim",
+      "support",
+      "Superhost",
+      "reviews"
     ]
   },
   {
-    "id": "2132586816952045749",
+    "id": "2133012987313324283",
     "source": "X",
     "category": "Best Practice",
-    "title": "Without a move-in inspection, tenants are left guessing",
-    "excerpt": "Reply to a deposit-deduction story: skipping a move-in inspection lets the landlord keep the tenant guessing about charges, so document everything at the start.",
-    "author": "@JuanCarlos55761",
-    "date": "2026-12-14",
-    "url": "https://x.com/JuanCarlos55761/status/2132586816952045749",
-    "engagement": 1,
+    "title": "Keep carpet invoices to separate wear and tear from damage",
+    "excerpt": "A real estate investor notes that deposit fights start over wear and tear versus tenant damage, and advises landlords to save the invoice when replacing carpet so the install date and expected lifespan can be shown.",
+    "author": "@OnlineREInvest",
+    "date": "2026-12-16",
+    "url": "https://x.com/OnlineREInvest/status/2133012987313324283",
+    "engagement": 0,
     "tags": [
-      "move-in",
-      "inspection",
+      "landlord",
       "deposit",
+      "wear and tear",
+      "evidence",
+      "carpet",
       "documentation"
     ]
   },
   {
-    "id": "2132470772610560242",
-    "source": "X",
-    "category": "Complaint",
-    "title": "A handyman tenant faces another landlord trying to keep the deposit",
-    "excerpt": "A tenant who says he always leaves homes as he found them, and got full deposits back from his last two landlords, says his current landlord is again trying to withhold it.",
-    "author": "@Vincentinz",
-    "date": "2026-12-14",
-    "url": "https://x.com/Vincentinz/status/2132470772610560242",
-    "engagement": 4,
-    "tags": [
-      "deposit",
-      "move-out",
-      "tenant",
-      "dispute"
-    ]
-  },
-  {
-    "id": "2132130050996605026",
-    "source": "X",
-    "category": "Idea",
-    "title": "Catch cleaner misses on same-day turnovers",
-    "excerpt": "Hosts ask how to catch small misses on same-day turnovers, like unswapped towels, missing supplies or items left by the last guest. Cleaner photos can be turned into a checklist, but someone still has to check the room.",
-    "author": "@jeffchheuy",
-    "date": "2026-12-13",
-    "url": "https://x.com/jeffchheuy/status/2132130050996605026",
-    "engagement": 0,
-    "tags": [
-      "turnover",
-      "cleaning",
-      "checklist",
-      "photos",
-      "STR"
-    ]
-  },
-  {
-    "id": "2132261535971979395",
-    "source": "X",
-    "category": "Idea",
-    "title": "Turn move-in photos into a dated room-by-room report",
-    "excerpt": "A tip for renters: on move-in day, photograph each room and turn the photos into a dated, room-by-room list of every scuff, stain, crack and broken item, then email it to the landlord to protect the deposit.",
-    "author": "@everyprompt_",
-    "date": "2026-12-13",
-    "url": "https://x.com/everyprompt_/status/2132261535971979395",
-    "engagement": 0,
-    "tags": [
-      "move-in",
-      "photos",
-      "inventory report",
-      "deposit",
-      "AI"
-    ]
-  },
-  {
-    "id": "2132582847500390899",
+    "id": "2132821603230556446",
     "source": "X",
     "category": "Best Practice",
-    "title": "A year-end review of what broke and which guest issues repeated",
-    "excerpt": "A short-term rental co-host suggests a year-end review for each property: what broke more than once, which vendors to keep, and which guest issues recurred. Then change one thing before January.",
-    "author": "@NSCohost",
-    "date": "2026-12-14",
-    "url": "https://x.com/NSCohost/status/2132582847500390899",
-    "engagement": 0,
+    "title": "Attach an inventory list before the tenancy agreement is signed",
+    "excerpt": "An estate surveyor explains that a caution fee is a refundable deposit if there is no damage, and that an inventory list should be attached before the agreement is signed.",
+    "author": "@oluwalanre2",
+    "date": "2026-12-15",
+    "url": "https://x.com/oluwalanre2/status/2132821603230556446",
+    "engagement": 3,
     "tags": [
-      "STR",
-      "maintenance",
-      "property management",
-      "review"
+      "inventory",
+      "deposit",
+      "caution fee",
+      "tenancy agreement",
+      "move-in",
+      "Nigeria"
     ]
   }
 ]
