@@ -1,14 +1,26 @@
 [
   {
-    "id": "linkedin-20261204-kent-housing-setup-window",
+    "id": "linkedin-20261203-fox-smart-upgrades",
     "source": "LinkedIn",
     "category": "Best Practice",
-    "title": "Two-week rent-free set-up window for short-let inventory and furnishing",
-    "excerpt": "Kent Housing UK recounts delaying the start of rent by two weeks so an operator could properly furnish the property, complete an inventory, take photos and create the listing before the first tenant or guest arrived. This avoided starting the arrangement under pressure and launched the property ready to perform.",
-    "author": "Kent Housing UK",
-    "date": "2026-12-04",
-    "url": "https://www.linkedin.com/posts/kent-housing-uk_shortlet-servicedaccommodation-propertymanagement-activity-7534532368599027713-xRqA",
+    "title": "Smart home upgrades for seamless short-term rental check-ins",
+    "excerpt": "Fox Property Management recommends installing keyless keypad entry, leak sensors near plumbing, a smart thermostat and whole-home mesh Wi-Fi to reduce coordination time and prevent winter damage for festival and short-term rentals in Boulder. These devices enable smoother guest arrivals and protect the property.",
+    "author": "Fox Property Management",
+    "date": "2026-12-03",
+    "url": "https://www.linkedin.com/posts/fox-property-management_foxpropertymanagement-sundanceboulder-activity-7534375940173250560-v0nN",
     "engagement": 0,
-    "tags": ["short-let", "furnished", "inventory", "move-in", "setup-window"]
+    "tags": ["short-term", "furnished", "check-in", "smart-home", "damage-prevention"]
+  },
+  {
+    "id": "linkedin-20261209-home-clean-estate-sort",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Agree on sorting categories before estate or move-out cleanouts",
+    "excerpt": "Home Clean Home advises separating decisions from labor in estate cleanouts by first agreeing on clear categories for kept items, family, donation, sale, disposal and review-only (documents, photos, jewelry). This prevents stalls and ensures the unit is cleared and ready for re-rent without last-minute disputes.",
+    "author": "Home Clean Home",
+    "date": "2026-12-09",
+    "url": "https://www.linkedin.com/posts/home-clean-home_the-hardest-part-of-an-estate-cleanout-is-activity-7536418277602942976-jBml",
+    "engagement": 0,
+    "tags": ["move-out", "cleanout", "documentation", "handover", "best-practice"]
   }
 ]
