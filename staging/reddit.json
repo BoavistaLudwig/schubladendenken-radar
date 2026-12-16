@@ -1,50 +1,38 @@
 [
   {
+    "id": "1yidgal",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Apartment's building manager not returning move-out bond",
+    "excerpt": "Australian tenant paid a $500 move-out bond but the building manager delayed paperwork, later asked for cleaning of hallway marks, and is withholding the bond even after admitting there was no move-out damage.",
+    "author": "u/unknown",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/shitrentals/comments/1yidgal/apartments_building_manager_not_returning_moveout/",
+    "engagement": 6,
+    "tags": ["deposit", "move-out", "bond", "damage", "Australia"]
+  },
+  {
+    "id": "1yhxfa5",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "[California] It’s been 24 days and landlord now says she needs more time to return deposit",
+    "excerpt": "California tenant has waited 24 days after move-out with no deposit refund or itemized statement. Landlord is now seeking more time and may charge for scratches on a 10-year-old refrigerator and a garage door damaged by roof issues.",
+    "author": "u/unknown",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/Tenant/comments/1yhxfa5/california_its_been_24_days_and_landlord_now_says/",
+    "engagement": 12,
+    "tags": ["deposit", "move-out", "California", "21-day", "damage"]
+  },
+  {
     "id": "1yhfglo",
     "source": "Reddit",
     "category": "Complaint",
     "title": "Landlord says she’ll only return my €600 deposit once she finds a new tenant – is this normal?",
-    "excerpt": "Dublin room tenant paid a cash deposit and first month's rent, moved out after giving notice, but the landlord says she spent the money and will return the deposit only after finding a new renter for Christmas. Commenters note this is not normal, deposits are not the landlord's to spend, and small claims is an option for such licensee situations.",
-    "author": "unknown",
+    "excerpt": "Dublin room tenant paid a €600 cash deposit and moved out last week. Landlord says she cannot return it until she finds a new renter because she needs the money for Christmas.",
+    "author": "u/unknown",
     "date": "2026-12-10",
     "url": "https://www.reddit.com/r/RentingInDublin/comments/1yhfglo/landlord_says_shell_only_return_my_600_deposit/",
-    "engagement": 0,
-    "tags": ["deposit", "move-out", "cash", "dispute", "Ireland", "licensee"]
-  },
-  {
-    "id": "1yg03f2",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "Tenancy deposit schemes allow landlords to hold security deposit for 2 months! (England)",
-    "excerpt": "After a tenancy ended in early November, the tenant requested a refund through the deposit scheme portal. The scheme gives the landlord until early January to respond, potentially delaying the return for months even though there is no valid inventory for claimed floor damage under the fridge.",
-    "author": "unknown",
-    "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/TenantsInTheUK/comments/1yg03f2/tenancy_deposit_schemes_allow_landlords_to_hold/",
-    "engagement": 0,
-    "tags": ["deposit", "TDS", "timeline", "inventory", "UK", "dispute"]
-  },
-  {
-    "id": "1yfkdo1",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "Moved into a Cockroach Infestation in MI",
-    "excerpt": "Michigan tenants discovered a significant cockroach infestation shortly after move-in. They documented it with photos, videos and maintenance requests. Management is treating the issue but has suggested the tenants may have introduced the pests during the move, raising questions about habitability and evidence.",
-    "author": "unknown",
-    "date": "2026-12-08",
-    "url": "https://www.reddit.com/r/renting/comments/1yfkdo1/moved_into_a_cockroach_infestation_in_mi/",
-    "engagement": 0,
-    "tags": ["move-in", "pest", "evidence", "habitability", "Michigan", "dispute"]
-  },
-  {
-    "id": "1yjhmae",
-    "source": "Reddit",
-    "category": "Complaint",
-    "title": "Colorado laws on security deposits",
-    "excerpt": "Tenant moved out early from a shared house after a falling out with roommates. Only one person signed the lease. They cleaned, took photos, but the lease signer has not responded about the security deposit status or whether the other roommate overstayed. Seeking advice on recovering their share under Colorado law without being on the lease.",
-    "author": "unknown",
-    "date": "2026-12-13",
-    "url": "https://www.reddit.com/r/renting/comments/1yjhmae/colorado_laws_on_security_deposits/",
-    "engagement": 0,
-    "tags": ["deposit", "roommates", "move-out", "photos", "Colorado", "evidence"]
+    "engagement": 8,
+    "tags": ["deposit", "move-out", "Ireland", "withholding"]
   }
 ]
