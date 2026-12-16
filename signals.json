@@ -1,5 +1,62 @@
 [
   {
+    "id": "2133081271689695393",
+    "source": "X",
+    "category": "Complaint",
+    "title": "Superhost stuck in a damage claim that has been paid but never closed",
+    "excerpt": "A Bangkok host with about 10 years on Airbnb says a paid claim is still open after more than 70 emails, a review check is on hold, and their Superhost status is at risk while the guest has moved on.",
+    "author": "@JackFrootBKK",
+    "date": "2026-12-16",
+    "url": "https://x.com/JackFrootBKK/status/2133081271689695393",
+    "engagement": 0,
+    "tags": [
+      "Airbnb",
+      "host",
+      "damage claim",
+      "support",
+      "Superhost",
+      "reviews"
+    ]
+  },
+  {
+    "id": "2133012987313324283",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Keep carpet invoices to separate wear and tear from damage",
+    "excerpt": "A real estate investor notes that deposit fights start over wear and tear versus tenant damage, and advises landlords to save the invoice when replacing carpet so the install date and expected lifespan can be shown.",
+    "author": "@OnlineREInvest",
+    "date": "2026-12-16",
+    "url": "https://x.com/OnlineREInvest/status/2133012987313324283",
+    "engagement": 0,
+    "tags": [
+      "landlord",
+      "deposit",
+      "wear and tear",
+      "evidence",
+      "carpet",
+      "documentation"
+    ]
+  },
+  {
+    "id": "2132821603230556446",
+    "source": "X",
+    "category": "Best Practice",
+    "title": "Attach an inventory list before the tenancy agreement is signed",
+    "excerpt": "An estate surveyor explains that a caution fee is a refundable deposit if there is no damage, and that an inventory list should be attached before the agreement is signed.",
+    "author": "@oluwalanre2",
+    "date": "2026-12-15",
+    "url": "https://x.com/oluwalanre2/status/2132821603230556446",
+    "engagement": 3,
+    "tags": [
+      "inventory",
+      "deposit",
+      "caution fee",
+      "tenancy agreement",
+      "move-in",
+      "Nigeria"
+    ]
+  },
+  {
     "id": "2132358065135763568",
     "source": "X",
     "category": "Complaint",
@@ -255,6 +312,24 @@
     ]
   },
   {
+    "id": "1yidgal",
+    "source": "Reddit",
+    "category": "Complaint",
+    "title": "Apartment's building manager not returning move-out bond",
+    "excerpt": "Australian tenant paid a $500 move-out bond but the building manager delayed paperwork, later asked for cleaning of hallway marks, and is withholding the bond even after admitting there was no move-out damage.",
+    "author": "u/unknown",
+    "date": "2026-12-11",
+    "url": "https://www.reddit.com/r/shitrentals/comments/1yidgal/apartments_building_manager_not_returning_moveout/",
+    "engagement": 6,
+    "tags": [
+      "deposit",
+      "move-out",
+      "bond",
+      "damage",
+      "Australia"
+    ]
+  },
+  {
     "id": "1yhfglo",
     "source": "Reddit",
     "category": "Complaint",
@@ -271,6 +346,24 @@
       "dispute",
       "Ireland",
       "licensee"
+    ]
+  },
+  {
+    "id": "linkedin-20261209-home-clean-estate-sort",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Agree on sorting categories before estate or move-out cleanouts",
+    "excerpt": "Home Clean Home advises separating decisions from labor in estate cleanouts by first agreeing on clear categories for kept items, family, donation, sale, disposal and review-only (documents, photos, jewelry). This prevents stalls and ensures the unit is cleared and ready for re-rent without last-minute disputes.",
+    "author": "Home Clean Home",
+    "date": "2026-12-09",
+    "url": "https://www.linkedin.com/posts/home-clean-home_the-hardest-part-of-an-estate-cleanout-is-activity-7536418277602942976-jBml",
+    "engagement": 0,
+    "tags": [
+      "move-out",
+      "cleanout",
+      "documentation",
+      "handover",
+      "best-practice"
     ]
   },
   {
@@ -799,6 +892,24 @@
       "dispute",
       "UK",
       "check-out"
+    ]
+  },
+  {
+    "id": "linkedin-20261203-fox-smart-upgrades",
+    "source": "LinkedIn",
+    "category": "Best Practice",
+    "title": "Smart home upgrades for seamless short-term rental check-ins",
+    "excerpt": "Fox Property Management recommends installing keyless keypad entry, leak sensors near plumbing, a smart thermostat and whole-home mesh Wi-Fi to reduce coordination time and prevent winter damage for festival and short-term rentals in Boulder. These devices enable smoother guest arrivals and protect the property.",
+    "author": "Fox Property Management",
+    "date": "2026-12-03",
+    "url": "https://www.linkedin.com/posts/fox-property-management_foxpropertymanagement-sundanceboulder-activity-7534375940173250560-v0nN",
+    "engagement": 0,
+    "tags": [
+      "short-term",
+      "furnished",
+      "check-in",
+      "smart-home",
+      "damage-prevention"
     ]
   },
   {
